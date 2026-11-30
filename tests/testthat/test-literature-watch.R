@@ -432,3 +432,23 @@ test_that("ncbi_request() retries 5xx answers from NCBI, not other errors", {
   for (status in c(400, 404)) expect_false(transient(httr2::response(status_code = status)))
   expect_equal(seen$policies$retry_max_tries, 6)
 })
+
+test_that("ncbi_request() waits and tries again when the connection drops, then gives up", {
+  tries <- 0
+  slept <- numeric(0)
+  local_mocked_bindings(req_perform = function(req, ...) {
+    tries <<- tries + 1
+    if (tries < 3) stop(structure(class = c("httr2_failure", "httr2_error", "error", "condition"),
+      list(message = "Stream error in the HTTP/2 framing layer", call = NULL)))
+    httr2::response(status_code = 200)
+  }, .package = "httr2")
+  sleep <- function(time) slept <<- c(slept, time)
+  settings <- read_config_yaml("config/literature-watch.yml")
+  expect_message(resp <- ncbi_request("esearch.fcgi", list(term = "x"), settings, sleep = sleep), "trying again in 15 minutes")
+  expect_equal(httr2::resp_status(resp), 200)
+  expect_equal(slept, c(900, 900))
+  tries <- -10
+  slept <- numeric(0)
+  expect_error(suppressMessages(ncbi_request("esearch.fcgi", list(term = "x"), settings, sleep = sleep)), "HTTP/2")
+  expect_equal(slept, c(900, 900))
+})

@@ -111,6 +111,10 @@ ncbi:
   base_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/
   tool: datashield-function-ideas   # the tool name NCBI asks for; no e-mail is sent
   rate_per_second: 3           # without an API key (NCBI_API_KEY: 10)
+  # A dropped connection (no answer at all) is tried again after these
+  # waits, in minutes; HTTP errors (429, 5xx) are retried at once with
+  # growing waits.
+  connection_retry_minutes: [15, 15]
 
 # The fields watched: each name and its part of the PubMed search. Every
 # field's search is
