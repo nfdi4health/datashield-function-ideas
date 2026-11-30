@@ -82,8 +82,9 @@ exists:
 # ordered by their share in the last `report$share_years` years), without
 # the first list's candidates and their variants (user, 2026-11-18). They
 # are researched by Claude (with web search) and proposed to the hub as a
-# pull request, three boxes per candidate: open an issue, not now, don't
-# suggest again. Methods with a hub issue (open or closed) are left out; a
+# pull request, four boxes per candidate: open an issue, not now, don't
+# suggest again, already exists in DataSHIELD (never suggested again).
+# Methods with a hub issue (open or closed) are left out; a
 # "don't suggest again" comes back when its papers reach `resuggest_factor`
 # times the count at the decision. The decisions are kept in
 # decisions.json under `data`. A brief is reused for

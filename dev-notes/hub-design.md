@@ -279,7 +279,13 @@ not aimed at a specific package.
   in DataSHIELD (no / partly, package), native R package.
 - **Three boxes per candidate (user, 2026-11-11):** *open issue* (on
   merge), *not now*, *don't suggest again* (back only if its paper count
-  clearly rises, e.g. doubles, config). **Exactly one per candidate,
+  clearly rises, e.g. doubles, config). A fourth since 2026-11-30 (user):
+  *already exists in DataSHIELD* (decision `exists`): the "Exists?" check
+  missed it; never suggested again, and the idea check says so in its
+  comment on a request for the method (no brief). Only the box, no
+  function name (user: a comment field maybe later). The same day: each
+  candidate's details (usage, verdict, brief, examples) folded, title and
+  boxes shown, deferred ones alike. **Exactly one per candidate,
   required** (user: "a fan of actually taking a decision"): a status check
   fails while a candidate has none or more than one, so the PR can't be
   merged undecided.

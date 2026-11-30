@@ -24,11 +24,17 @@ text
 - [ ] Open an issue
 - [ ] Not now
 - [ ] Don't suggest again
+- [ ] Already exists in DataSHIELD
+<!-- candidate: pam -->
+- [ ] Open an issue
+- [ ] Not now
+- [ ] Don't suggest again
+- [x] Already exists in DataSHIELD
 <!-- literature-watch-candidates: 2026-11 -->`;
 
 test("boxes are read per candidate, outside them nothing counts", () => {
   const d = parseDecisions(body);
-  assert.deepEqual(d, { "fine-gray": ["issue"], "cox-regression/time-varying": ["not-now", "dont-suggest"], splines: [] });
+  assert.deepEqual(d, { "fine-gray": ["issue"], "cox-regression/time-varying": ["not-now", "dont-suggest"], splines: [], pam: ["exists"] });
   assert.deepEqual(undecided(d), [{ key: "cox-regression/time-varying", ticked: 2 }, { key: "splines", ticked: 0 }]);
   assert.equal(candidatesMonth(body), "2026-11");
   assert.equal(candidatesMonth("none"), null);

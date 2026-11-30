@@ -9,7 +9,7 @@
 import { readFileSync, appendFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 
-const BOXES = { "open an issue": "issue", "not now": "not-now", "don't suggest again": "dont-suggest" };
+const BOXES = { "open an issue": "issue", "not now": "not-now", "don't suggest again": "dont-suggest", "already exists in datashield": "exists" };
 
 // Per candidate key (from its marker) the ticked boxes' decisions.
 export function parseDecisions(body) {

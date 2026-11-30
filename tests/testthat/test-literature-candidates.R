@@ -50,6 +50,9 @@ test_that("rank_candidates() counts papers, orders by share and applies tracked 
   decided <- rank_candidates(cand_register(), cand_vocab(), cand_settings, d, list(), months, months)
   expect_equal(decided$status[decided$key == "fine-gray"], "skipped")
   expect_equal(decided$status[decided$key == "cox-regression/time-varying"], "deferred")
+  exists <- rank_candidates(cand_register(), cand_vocab(), cand_settings, list(mice = list(decision = "exists", papers = 1)),
+    list(), months, months)
+  expect_equal(exists$status[exists$key == "mice"], "exists")
   d$`fine-gray`$papers <- 3
   again <- rank_candidates(cand_register(), cand_vocab(), cand_settings, d, list(), months, months)
   expect_equal(again$status[again$key == "fine-gray"], "new")
@@ -237,4 +240,43 @@ test_that("the pull request lists the most used and the rising candidates in the
   expect_lt(which(body == "<!-- candidate: fine-gray -->"), rise)
   expect_gt(which(body == "<!-- candidate: mice -->"), rise)
   expect_true(any(grepl("40.0% of the sampled papers of all years read (6 papers), 50.0% in the last years", body, fixed = TRUE)))
+})
+
+test_that("a candidate shows its title and boxes, the rest is folded", {
+  v <- cand_vocab()
+  new <- data.frame(key = "fine-gray", method = "fine-gray", variant = "", verdict = "none", `function` = "",
+    note = "", papers = 6, share = 0.4, recent_papers = 6, recent_share = 0.5, trend = "rising", fields = "cancer",
+    examples = '[{"title": "A paper", "pmid": "1"}]', list = "most-used", check.names = FALSE)
+  sec <- format_candidate_section(1, new[1, ], v, list(summary = "A brief."), "2026-11-20")
+  open <- grep("^<details>", sec)
+  close <- grep("^</details>$", sec)
+  expect_length(open, 1)
+  expect_length(close, 1)
+  expect_true(startsWith(sec[1], "### 1. "))
+  boxes <- which(sec %in% c("- [ ] Open an issue", "- [ ] Not now", "- [ ] Don't suggest again"))
+  expect_length(boxes, 3)
+  expect_true(all(boxes < open))
+  inside <- sec[(open + 1):(close - 1)]
+  expect_true(any(grepl("^Used in", inside)))
+  expect_true(any(grepl("^In DataSHIELD:", inside)))
+  expect_true(any(grepl("^Example papers:", inside)))
+  expect_equal(sec[open + 1], "")
+  expect_true("- [ ] Already exists in DataSHIELD" %in% sec)
+})
+
+test_that("deferred candidates show their name and boxes, usage and brief folded", {
+  v <- cand_vocab()
+  row <- data.frame(key = "mice", method = "mice", variant = "", verdict = "none", `function` = "", note = "",
+    papers = 6, share = 0.4, recent_papers = 6, recent_share = 0.5, trend = "steady", fields = "cancer",
+    examples = "[]", list = "most-used", check.names = FALSE)
+  body <- format_candidates_body(row[0, ], row, row[0, ], list(), v, list(mice = list(description = "Imputes.")), "2026-11",
+    researched_on = list(mice = "2026-11-20"))
+  d <- which(body == "## Deferred")
+  marker <- which(body == "<!-- candidate: mice -->")
+  open <- which(startsWith(body, "<details><summary>Usage and brief"))
+  close <- which(body == "</details>")
+  expect_true(d < marker && marker < open)
+  inside <- body[open:close[close > open][1]]
+  expect_true(any(grepl("40.0% of papers (6), trend steady.", inside, fixed = TRUE)))
+  expect_true(any(grepl("Brief of 2026-11-20", inside, fixed = TRUE)))
 })

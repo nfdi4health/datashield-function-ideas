@@ -65,4 +65,7 @@ texts:
     fit: "**Would fit:** %s"
     sources: "Sources (copy to open): %s"
   brief_failed: "_No brief this time: the research call failed._"
+  # A maintainer ticked "Already exists in DataSHIELD" for this method in a
+  # candidate pull request (%s: its number, or empty).
+  maintainer_exists: "A maintainer marked this method as already available in DataSHIELD%s, so there is no research brief. If the check above didn't find the function, the catalogue's description may not name the method."
   footer: "Checked against the DataSHIELD package catalogue (FederatedMethods/packages) on %s, from the functions' titles and descriptions only, so read a function's documentation before relying on this. The check runs once per issue; delete this comment to have it run again."

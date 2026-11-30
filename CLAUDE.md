@@ -85,3 +85,7 @@ runs (`hub-files`, for R and the scripts; also the defaults
   `candidates$research_max_age_days` (183) while the verdict and the
   catalogue functions found stay the same; after that Claude updates the
   earlier brief ("what's new"); "not now" gaps keep theirs until then.
+  Four boxes per candidate since 2026-11-30 (user): the fourth, "Already
+  exists in DataSHIELD" (`exists`), leaves the method out for good and is
+  named in the idea check's comment on a request for it; each candidate's
+  details (deferred ones too) are folded, title and boxes shown.

@@ -218,6 +218,10 @@ test_that("a hand-written idea gets a research brief as plain text; a failed cal
   r$research <- NULL
   r$research_failed <- TRUE
   expect_match(format_idea_comment(r, idea_settings(), Sys.Date())$body, "No brief this time", fixed = TRUE)
+  r$research_failed <- NULL
+  r$maintainer_exists <- 25
+  expect_match(format_idea_comment(r, idea_settings(), Sys.Date())$body,
+    "A maintainer marked this method as already available in DataSHIELD (#25)", fixed = TRUE)
   local_global_mock(call_claude_tool = function(claude, tool, prompt) stop("Claude AI usage limit reached|1763400000"))
   expect_true(research_idea(researcher, iss, r, NULL)$limit)
 })
