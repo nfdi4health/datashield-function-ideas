@@ -8,8 +8,9 @@
 # newest). Keys in fewer than `candidates$min_papers` papers over all
 # years are left out. `status`: "tracked" (a hub issue carries its marker:
 # `tracked`, key -> issue number), "skipped" (don't suggest again, until
-# its papers reach `resuggest_factor` times the count then), "deferred"
-# (not now) or "new". Ordered by share over all years, rising trends first
+# its papers reach `resuggest_factor` times the count then), "exists"
+# (already exists in DataSHIELD, the check missed it: never suggested
+# again), "deferred" (not now) or "new". Ordered by share over all years, rising trends first
 # on ties: the "most used" list. The "on the rise" list is taken from the
 # same table (candidates_literature.R).
 rank_candidates <- function(reg, vocab, settings, decisions, tracked, months, recent) {
@@ -53,6 +54,7 @@ rank_candidates <- function(reg, vocab, settings, decisions, tracked, months, re
     if (identical(d$decision, "dont-suggest")) {
       return(if (out$papers[i] >= (cs$resuggest_factor %||% 2) * (d$papers %||% 0)) "new" else "skipped")
     }
+    if (identical(d$decision, "exists")) return("exists")
     if (identical(d$decision, "not-now")) return("deferred")
     "new"
   }, "")

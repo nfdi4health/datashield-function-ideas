@@ -9,7 +9,9 @@
 # candidate list reads from bots' comments as tracked, while a match by
 # Claude is labelled as such. `result$research` (research_idea()) adds the
 # brief, every field as plain text, sources included (readable, not links);
-# `result$research_failed` a line that it couldn't be written. Returns
+# `result$research_failed` a line that it couldn't be written;
+# `result$maintainer_exists` (the candidate pull request's number) a line
+# that a maintainer marked the method as already in DataSHIELD. Returns
 # list(body, label).
 format_idea_comment <- function(result, settings, today) {
   s <- settings
@@ -48,6 +50,10 @@ format_idea_comment <- function(result, settings, today) {
       lines <- c(lines, "", paste(sprintf(t$literature_close[[lit$relation]] %||% t$literature_close$same, name), numbers))
       if (nzchar(trimws(lit$note %||% ""))) lines <- c(lines, sprintf(t$note, plain(lit$note)))
     }
+  }
+  if (!is.null(result$maintainer_exists)) {
+    pr <- gsub("[^0-9]", "", as.character(result$maintainer_exists))
+    lines <- c(lines, "", sprintf(t$maintainer_exists, if (nzchar(pr)) paste0(" (#", pr, ")") else ""))
   }
   r <- result[["research"]]
   if (!is.null(r)) {

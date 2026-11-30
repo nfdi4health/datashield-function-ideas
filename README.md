@@ -31,7 +31,7 @@ the demand.
   (PubMed, PMC) for the methods health research uses. Once a month it
   proposes the most used methods DataSHIELD lacks in a pull request, each
   with a short brief, for a maintainer to decide: open an issue, not now,
-  or don't suggest again.
+  don't suggest again, or already exists in DataSHIELD.
 
 ## What happens to an idea
 

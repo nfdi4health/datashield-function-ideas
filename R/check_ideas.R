@@ -49,6 +49,7 @@ if (is.null(inventory)) {
 data_dir <- file.path(Sys.getenv("WATCH_DATA_DIR", "watch-data"), watch$files$data %||% "literature-watch/data")
 vocab <- if (dir.exists(data_dir)) read_vocabulary(data_dir) else NULL
 reg <- if (dir.exists(data_dir)) read_register(data_dir) else NULL
+decisions <- if (dir.exists(data_dir)) read_decisions(data_dir) else list()
 reader <- claude_client("idea-reading", "prompts/idea-reading-prompt.md")
 judge <- claude_client("methods-exists", "prompts/methods-exists-prompt.md")
 matcher <- claude_client("idea-literature", "prompts/idea-literature-prompt.md")
@@ -74,8 +75,14 @@ for (issue in ideas$ideas) {
       parts <- strsplit(lit$key, "/", fixed = TRUE)[[1]]
       lit$name <- method_label(vocab, parts[1], if (length(parts) > 1) parts[2] else "")
       x$result$literature <- c(lit, idea_literature_stats(reg, vocab, lit$key, months, recent))
+      # a maintainer marked the method as already in DataSHIELD in a
+      # candidate pull request: said in the comment, no brief needed
+      d <- decisions[[lit$key]]
+      if (identical(d$decision, "exists") && (isTRUE(lit$exact) || identical(lit$relation, "same"))) {
+        x$result$maintainer_exists <- d$pr %||% ""
+      }
     }
-    if (x$result$verdict$verdict %in% unlist(settings$research_verdicts)) {
+    if (is.null(x$result$maintainer_exists) && x$result$verdict$verdict %in% unlist(settings$research_verdicts)) {
       r <- research_idea(researcher, issue, x$result, x$result$literature, settings$max_research_issue_chars %||% 1500)
       if (r$limit) {
         message("Stopped at the subscription's usage limit; the rest waits for the next run.")
