@@ -10497,6 +10497,17 @@ methods:
     - ecdf
     added: '2026-11-19'
     by: b1852a99
+    exists:
+      verdict: none
+      function: ''
+      quote: ''
+      note: I looked for a Kolmogorov-Smirnov test comparing empirical CDFs; the candidates
+        offer only Shapiro-Wilk, Anderson-Darling or an unspecified normality test,
+        ECDF-based summary statistics, and random number generators, and none says
+        it runs a KS test.
+      checked: '2026-11-30'
+      candidates: 49201b07
+      by: cbf0bb02
   kriging:
     name: Kriging
     description: Interpolates spatial values at unobserved locations using a fitted

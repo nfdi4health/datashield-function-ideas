@@ -147,6 +147,47 @@
       ]
     }
   },
+  "kolmogorov-smirnov-test": {
+    "date": "2026-11-30",
+    "verdict": "none",
+    "candidates": "49201b07",
+    "research": {
+      "description": "The Kolmogorov-Smirnov (KS) test measures the largest vertical gap between two cumulative distribution functions. The one-sample version compares a variable's empirical CDF with a fully specified reference distribution, and the two-sample version compares the empirical CDFs of two groups. Health researchers mostly use it to check normality before choosing a parametric test, and to compare the distributions of biomarkers, dietary intakes or other continuous measures between groups or cohorts. In the sampled papers it is most common in nutrition, metabolic and cardiovascular research.",
+      "federated": "I found no DataSHIELD-style implementation. The literature has three related lines. Xie, Shi and Song (J Appl Stat 2023) give a divide-and-conquer two-node KS test for data spread across machines, with communication cost and privacy as the motivation. Differentially private KS-type tests (Electronic Journal of Statistics 2025, and a 2018 Journal of Privacy and Confidentiality paper) add calibrated noise to the statistic or the ECDF. A US patent application describes a secure multiparty distribution-similarity test that uses encrypted vectors. A practical DataSHIELD version could be one-shot. The client sends a common grid of thresholds, taken from a fixed grid or from the noisy pooled quantiles that ds.quantileMean already gives. Each server returns, per group, the number of observations at or below each threshold plus its total n. The client then pools these into ECDFs and takes the maximum gap against the reference CDF or between groups, which gives a grid-approximated D and an asymptotic p-value. A simpler but weaker alternative is a meta-analysis: each server runs ks.test locally and returns D, n and the p-value, and the client combines the p-values with Fisher's or Stouffer's method.",
+      "disclosure": "In the grid approach, what leaves each server is a vector of cumulative counts at the agreed thresholds plus the sample size. This is essentially a cumulative histogram. The main risk is thresholds that are too close together, whether chosen by the analyst or repeated across calls: when two adjacent counts differ by one or a few, the interval isolates individuals and their values can be narrowed down by differencing. So the counts in each interval need the usual minimum cell-count filter and the number of grid points needs a cap. Returning the local D in the meta-analysis approach is not harmless either. In the one-sample case, D equals |i/n - F0(x_i)| at some observation, so knowing D, n and the reference CDF can pin down candidate individual values. This suggests returning only the p-value or a rounded D, and refusing small n.",
+      "fit": "It would fit in dsBase/dsBaseClient as a new aggregate function (for example ds.ksTest). It would reuse the quantile and histogram logic and disclosure filters already behind ds.quantileMean and ds.histogram, and would sit next to the existing normality and ECDF summary functions.",
+      "r_packages": [
+        {
+          "package": "stats",
+          "function": "ks.test",
+          "note": "Part of base R. It runs the one-sample test against any named reference CDF and the two-sample test, with exact or asymptotic p-values. It does not correct for parameters estimated from the data, so the Lilliefors variant is needed for that."
+        },
+        {
+          "package": "KSgeneral",
+          "function": "disc_ks_test / cont_ks_test / KS2sample",
+          "note": "Gives exact p-values for continuous, discrete and mixed reference distributions. The two-sample test allows ties. Version 2.1.0 appeared on CRAN in August 2026."
+        },
+        {
+          "package": "dgof",
+          "function": "ks.test",
+          "note": "Extends stats::ks.test to discrete reference distributions. KSgeneral imports it and offers faster replacements."
+        },
+        {
+          "package": "twosamples",
+          "function": "ks_test",
+          "note": "A two-sample KS test with permutation p-values, alongside Kuiper, Cramer-von Mises, Anderson-Darling and Wasserstein tests. It also accepts ordered factors."
+        }
+      ],
+      "sources": [
+        "https://cran.r-project.org/web/packages/KSgeneral/index.html",
+        "https://cran.r-project.org/web/packages/twosamples/index.html",
+        "https://ideas.repec.org/a/taf/japsta/v50y2023i3p555-573.html",
+        "https://projecteuclid.org/journals/electronic-journal-of-statistics/volume-19/issue-1/Differentially-private-Kolmogorov-Smirnov-type-tests/10.1214/25-EJS2349.pdf",
+        "https://journalprivacyconfidentiality.org/index.php/jpc/article/download/666/660/",
+        "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12547939"
+      ]
+    }
+  },
   "kruskal-wallis-test": {
     "date": "2026-11-27",
     "verdict": "none",
