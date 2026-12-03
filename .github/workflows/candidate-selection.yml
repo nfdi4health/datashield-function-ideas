@@ -2,7 +2,7 @@ name: Candidate Selection
 
 # The candidate selection: which methods health research uses often that
 # DataSHIELD lacks, from everything the literature watch has read so far,
-# researched and proposed here as a pull request with three boxes per
+# researched and proposed here as a pull request with four boxes per
 # candidate. It runs in the private runner repository (monthly, and in one
 # queue with the implementer and the literature watch, on the maintainer's
 # Claude subscription); this starts an extra run there. It reads no papers.
