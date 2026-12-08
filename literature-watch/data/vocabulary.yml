@@ -51,6 +51,27 @@ methods:
     - flexsurv
     added: '2026-11-19'
     by: b1852a99
+    variants:
+      generalized-gamma-distribution:
+        name: Generalized gamma distribution
+      interval-censoring:
+        name: Interval-censored outcome
+      log-logistic-distribution:
+        name: Log-logistic distribution
+      lognormal-distribution:
+        name: Log-normal distribution
+      mixed-effects:
+        name: Mixed effects
+      penalized:
+        name: Penalized estimation
+      robust-standard-errors:
+        name: Robust standard errors
+      shared-frailty:
+        name: Shared frailty
+      time-varying-covariates:
+        name: Time-varying covariates
+      weibull-distribution:
+        name: Weibull distribution
   ace-twin-model:
     name: ACE twin model
     description: Splits the variance of a trait into additive genetic, common environment
@@ -1684,6 +1705,20 @@ methods:
     - zcompositions
     added: '2026-12-04'
     by: b1852a99
+  bayesian-negative-binomial-regression:
+    name: Bayesian negative binomial regression
+    description: Fits negative binomial count models with prior distributions and
+      posterior inference via MCMC or variational methods.
+    keywords:
+    - bayesian
+    - negative
+    - binomial
+    - counts
+    - posterior
+    - mcmc
+    - overdispersion
+    added: '2026-12-08'
+    by: a11fc3a8
   bayesian-network:
     name: Bayesian network
     description: Learns a directed acyclic graph of conditional dependencies among
@@ -2898,6 +2933,15 @@ methods:
     - prediction model
     added: '2026-11-19'
     by: b1852a99
+    variants:
+      bootstrap-optimism-corrected:
+        name: Bootstrap optimism-corrected
+      loess-smoothed:
+        name: LOESS-smoothed curve
+      spline-smoothed:
+        name: Spline-smoothed curve
+      time-specific-survival:
+        name: Time-specific survival calibration
   calibration-in-the-large:
     name: Calibration-in-the-large
     description: Compares the mean predicted risk with the observed outcome rate,
@@ -2966,6 +3010,20 @@ methods:
     - difference-in-differences
     added: '2026-11-19'
     by: b1852a99
+  camera-gene-set-test:
+    name: CAMERA competitive gene set test
+    description: Competitive gene set test that adjusts the variance of the set statistic
+      for inter-gene correlation estimated from the data.
+    keywords:
+    - camera
+    - gene
+    - set
+    - competitive
+    - correlation
+    - limma
+    - enrichment
+    added: '2026-12-08'
+    by: a11fc3a8
   cancer-progression-model:
     name: Cancer progression modeling
     description: Infers the temporal ordering of genomic alterations during tumor
@@ -3243,6 +3301,19 @@ methods:
     - powell
     added: '2026-11-19'
     by: b1852a99
+  censored-value-imputation:
+    name: Iterative imputation of censored values
+    description: Iteratively imputes censored (e.g. below-detection or right-censored)
+      values from a fitted parametric survival model until the estimates converge.
+    keywords:
+    - imputation
+    - censored
+    - iterative
+    - survival
+    - aft
+    - detection limit
+    added: '2026-12-08'
+    by: a11fc3a8
   centered-log-ratio-transformation:
     name: Centered log-ratio transformation
     description: Transforms compositional data by taking the log of each component
@@ -3995,6 +4066,25 @@ methods:
     - crr
     added: '2026-11-19'
     by: b1852a99
+    variants:
+      bootstrap-standard-errors:
+        name: Bootstrap standard errors
+      cause-specific-hazards:
+        name: Cause-specific hazards
+      clustered-observations:
+        name: Clustered observations
+      lunn-mcneil-data-augmentation:
+        name: Lunn-McNeil data augmentation
+      marginal-model:
+        name: Marginal model
+      piecewise-constant-baseline-hazard:
+        name: Piecewise-constant baseline hazard
+      smoothed-hazards:
+        name: Smoothed hazards
+      stratified:
+        name: Stratified analysis
+      weighted:
+        name: Weighted analysis
   competing-risks-screening-model:
     name: Competing risks model for pre-eclampsia screening
     description: Combines a prior distribution of gestational age at delivery with
@@ -4168,6 +4258,20 @@ methods:
         name: Time-dependent C-index
       unos-c:
         name: Uno's IPCW C
+  condition-index:
+    name: Condition index (Belsley collinearity diagnostics)
+    description: Diagnoses multicollinearity from the eigenvalues of the scaled design
+      matrix, with condition indices and variance-decomposition proportions.
+    keywords:
+    - condition
+    - index
+    - collinearity
+    - eigenvalue
+    - variance
+    - decomposition
+    - belsley
+    added: '2026-12-08'
+    by: a11fc3a8
   conditional-autoregressive-model:
     name: Conditional autoregressive (CAR) model
     description: A spatial model in which each area's random effect depends on the
@@ -6134,6 +6238,23 @@ methods:
     - fold change
     added: '2026-11-19'
     by: b1852a99
+    variants:
+      compositionally-aware:
+        name: Compositionally aware analysis
+      covariate-adjusted:
+        name: Covariate-adjusted analysis
+      css-normalized:
+        name: CSS-normalized counts
+      longitudinal:
+        name: Longitudinal analysis
+      mixed-effects:
+        name: Mixed-effects model
+      multi-method-consensus:
+        name: Multi-method consensus
+      nonparametric:
+        name: Nonparametric testing
+      wald-test:
+        name: Wald test inference
   differential-chip-seq-analysis:
     name: Differential ChIP-seq analysis
     description: Finds genomic regions where ChIP-seq read enrichment differs between
@@ -6531,6 +6652,29 @@ methods:
     - time series
     added: '2026-11-19'
     by: b1852a99
+    variants:
+      b-spline-basis:
+        name: B-spline basis
+      linear-lag-response:
+        name: Linear lag-response
+      logistic-outcome:
+        name: Logistic outcome model
+      mixed-effects-dlnm:
+        name: Mixed-effects DLNM
+      natural-spline-basis:
+        name: Natural spline basis
+      natural-spline-lag-response:
+        name: Natural spline lag-response
+      penalized-dlnm:
+        name: Penalized DLNM
+      poisson-outcome:
+        name: Poisson outcome
+      polynomial-lag-response:
+        name: Polynomial lag-response
+      quasi-poisson-outcome:
+        name: Quasi-Poisson outcome
+      unconstrained-lag:
+        name: Unconstrained lag structure
   divnet:
     name: DivNet diversity estimation
     description: Estimates microbial community diversity indices while accounting
@@ -7938,6 +8082,8 @@ methods:
     added: '2026-11-19'
     by: b1852a99
     variants:
+      adaptive-linear-step-up:
+        name: Adaptive linear step-up
       bayesian-fdr:
         name: Bayesian FDR
       benjamini-hochberg:
@@ -7946,10 +8092,18 @@ methods:
         name: Benjamini-Yekutieli procedure
       discrete-fdr:
         name: Discrete FDR
+      hierarchical-fdr:
+        name: Hierarchical FDR
+      permutation-based-fdr:
+        name: Permutation-based FDR
+      step-down-fdr:
+        name: Step-down FDR procedure
       storey-q-value:
         name: Storey q-value
       two-stage-benjamini-krieger-yekutieli:
         name: Two-stage Benjamini-Krieger-Yekutieli
+      weighted-fdr:
+        name: Weighted FDR
     exists:
       verdict: none
       function: ''
@@ -9187,6 +9341,15 @@ methods:
     - fgsea
     added: '2026-11-19'
     by: b1852a99
+    variants:
+      permutation-based:
+        name: Permutation-based significance
+      pre-ranked:
+        name: Pre-ranked GSEA
+      probe-number-bias-adjustment:
+        name: Probe-number bias adjustment
+      wilcoxon-rank-sum:
+        name: Wilcoxon rank-sum statistic
   generalized-additive-mixed-model:
     name: Generalized additive mixed model (GAMM)
     description: Fits smooth nonlinear covariate effects together with random effects
@@ -12711,6 +12874,10 @@ methods:
       candidates: c6c63a25
       by: cbf0bb02
     variants:
+      bootstrap-p-value:
+        name: Bootstrap p-value
+      monte-carlo-p-value:
+        name: Monte Carlo p-value
       survey-weighted:
         name: Survey-weighted Kruskal-Wallis
       tie-corrected:
@@ -14757,6 +14924,21 @@ methods:
     - detection
     added: '2026-11-19'
     by: b1852a99
+  magenta:
+    name: MAGENTA gene set enrichment analysis
+    description: Tests GWAS summary statistics for enrichment of gene sets among genes
+      with strong association after correcting gene scores for confounders such as
+      gene size and LD.
+    keywords:
+    - magenta
+    - gwas
+    - gene
+    - set
+    - enrichment
+    - pathway
+    - snp
+    added: '2026-12-08'
+    by: a11fc3a8
   magma-gene-based-analysis:
     name: MAGMA gene-based analysis
     description: Aggregates SNP-level GWAS association signals into gene-level and
@@ -16821,6 +17003,8 @@ methods:
         name: Bootstrap inference
       class-probability-predictors:
         name: Class-probability predictors
+      class-probability-weighted:
+        name: Class-probability weighting
       cluster-robust-standard-errors:
         name: Cluster-robust standard errors
       complex-survey-design:
@@ -16829,6 +17013,8 @@ methods:
         name: Fixed effects
       forward-selection:
         name: Forward selection
+      hierarchical-block-entry:
+        name: Hierarchical block entry
       interaction-terms:
         name: Interaction terms
       inverse-probability-weighted:
@@ -19195,6 +19381,21 @@ methods:
     - delta adjustment
     added: '2026-11-22'
     by: b1852a99
+  pc-air:
+    name: PC-AiR (PCA in related samples)
+    description: Principal component analysis for population structure that computes
+      components on a set of mutually unrelated individuals and projects relatives
+      onto them, accounting for known or cryptic relatedness.
+    keywords:
+    - pcair
+    - relatedness
+    - kinship
+    - ancestry
+    - genotype
+    - population
+    - structure
+    added: '2026-12-08'
+    by: a11fc3a8
   pc-algorithm:
     name: PC algorithm (causal structure discovery)
     description: Learns a causal directed acyclic graph from data by removing edges
@@ -20127,6 +20328,17 @@ methods:
     - curvilinear
     added: '2026-11-21'
     by: b1852a99
+    variants:
+      cubic:
+        name: Cubic (third-degree)
+      orthogonal-polynomials:
+        name: Orthogonal polynomials
+      quadratic:
+        name: Quadratic (second-degree)
+      response-surface:
+        name: Response surface model
+      robust-standard-errors:
+        name: Robust standard errors
   polyserial-correlation:
     name: Polyserial correlation
     description: Estimates the correlation between a continuous variable and an ordinal
@@ -20328,6 +20540,19 @@ methods:
     - bistability
     - landscape
     added: '2026-12-02'
+    by: b1852a99
+  potential-impact-fraction:
+    name: Potential impact fraction
+    description: Estimates the proportional reduction in disease burden expected if
+      the distribution of an exposure were shifted to a counterfactual distribution.
+    keywords:
+    - potential impact fraction
+    - pif
+    - attributable fraction
+    - counterfactual exposure
+    - burden
+    - relative risk
+    added: '2026-12-08'
     by: b1852a99
   power-analysis:
     name: Power analysis
@@ -20560,8 +20785,16 @@ methods:
     variants:
       clr-transformed:
         name: Centered log-ratio PCA
+      compcor:
+        name: CompCor noise components
+      component-rotation:
+        name: Component rotation
+      epistructure:
+        name: EPISTRUCTURE ancestry CpGs
       fixed-loadings-projection:
         name: Fixed loadings projection
+      genetic-relationship-matrix:
+        name: GRM eigendecomposition
       marchenko-pastur-denoising:
         name: Marchenko-Pastur denoising
       multilevel-pca:
@@ -20574,8 +20807,16 @@ methods:
         name: Orthogonal rotation
       pareto-scaling:
         name: Pareto scaling
+      permutation-testing:
+        name: Permutation significance testing
       polychoric-correlation-matrix:
         name: Polychoric correlation PCA
+      procrustes-bootstrap:
+        name: Procrustes-aligned bootstrap
+      residual-pca:
+        name: PCA of residuals
+      spearman-correlation-matrix:
+        name: Spearman correlation PCA
       unit-variance-scaling:
         name: Unit variance scaling
       varimax-rotation:
@@ -21956,6 +22197,21 @@ methods:
     - growth model
     added: '2026-12-02'
     by: b1852a99
+  refactor:
+    name: ReFACTor cell-type composition adjustment
+    description: Reference-free adjustment for cell-type composition in methylation
+      data that selects informative CpG sites via a low-rank approximation and then
+      computes principal components on them.
+    keywords:
+    - refactor
+    - methylation
+    - cell
+    - composition
+    - low-rank
+    - components
+    - ewas
+    added: '2026-12-08'
+    by: a11fc3a8
   region-of-interest-analysis:
     name: Region of interest (ROI) analysis
     description: Tests imaging effects within predefined brain regions instead of
@@ -23278,6 +23534,21 @@ methods:
     - posterior
     added: '2026-12-01'
     by: b1852a99
+  semiparametric-aft-model:
+    name: Semiparametric accelerated failure time model
+    description: Accelerated failure time regression estimated without a specified
+      error distribution, using rank-based or censoring-weighted least squares estimating
+      equations.
+    keywords:
+    - aft
+    - semiparametric
+    - least squares
+    - rank
+    - censored
+    - survival
+    - buckley-james
+    added: '2026-12-08'
+    by: a11fc3a8
   semipartial-correlation:
     name: Semipartial (part) correlation
     description: Measures the correlation between an outcome and a predictor after
@@ -23372,6 +23643,20 @@ methods:
     - schaubel
     added: '2026-11-28'
     by: b1852a99
+  setrank:
+    name: SetRank gene set enrichment analysis
+    description: Ranked gene set enrichment method that discards sets whose significance
+      is driven by overlap with other significant sets.
+    keywords:
+    - setrank
+    - gene
+    - set
+    - enrichment
+    - ranked
+    - overlap
+    - pathway
+    added: '2026-12-08'
+    by: a11fc3a8
   shaffer-correction:
     name: Shaffer's multiple comparison procedure
     description: Adjusts p-values of pairwise comparisons by a sequentially rejective
@@ -24768,6 +25053,8 @@ methods:
         name: Hierarchical block entry
       likelihood-ratio-criterion:
         name: Likelihood ratio criterion
+      wald-criterion:
+        name: Wald test criterion
   stochastic-actor-oriented-model:
     name: Stochastic actor-oriented model (SAOM / SIENA)
     description: Models how social network ties and actor behaviour change together
@@ -26447,6 +26734,15 @@ methods:
       checked: '2026-11-27'
       candidates: 156b1bd4
       by: cbf0bb02
+    variants:
+      full-collinearity-vif:
+        name: Full collinearity VIF
+      generalized-vif:
+        name: Generalized VIF
+      stepwise-vif-elimination:
+        name: Stepwise VIF elimination
+      tolerance:
+        name: Tolerance statistic
   variance-partitioning:
     name: Variance partitioning
     description: Decomposes the total variance of an outcome into fractions attributable
@@ -31049,6 +31345,10 @@ names:
   cox regression:
     method: cox-regression
     by: b1852a99
+  cox robust score test:
+    method: cox-regression
+    variant: robust score test
+    by: b1852a99
   cox-snell residuals:
     method: cox-snell-residuals
     by: b1852a99
@@ -31212,6 +31512,9 @@ names:
     method: nelson-aalen-estimator
     by: b1852a99
   cumulative incidence:
+    method: cumulative-incidence-function
+    by: b1852a99
+  cumulative incidence analysis:
     method: cumulative-incidence-function
     by: b1852a99
   cumulative incidence competing risk:
@@ -34000,6 +34303,9 @@ names:
   geostatistical model:
     method: geostatistical-model
     by: b1852a99
+  getis-ord gi*:
+    method: getis-ord-gi-star
+    by: b1852a99
   getis-ord gi* hot spot analysis:
     method: getis-ord-gi-star
     by: b1852a99
@@ -35734,6 +36040,10 @@ names:
     by: b1852a99
   joint cox regression:
     method: cox-regression
+    variant: joint
+    by: b1852a99
+  joint f-test:
+    method: f-test
     variant: joint
     by: b1852a99
   joint frailty model:
@@ -37991,6 +38301,10 @@ names:
     by: b1852a99
   minimum detectable change:
     method: minimal-detectable-change
+    by: b1852a99
+  minimum detectable effect power calculation:
+    method: power-analysis
+    variant: minimum detectable effect
     by: b1852a99
   minimum entropy decomposition:
     method: minimum-entropy-decomposition
@@ -41159,6 +41473,9 @@ names:
   potential analysis:
     method: potential-analysis
     by: b1852a99
+  potential impact fraction:
+    method: potential-impact-fraction
+    by: b1852a99
   power analysis:
     method: power-analysis
     by: b1852a99
@@ -43623,6 +43940,10 @@ names:
   simon two-stage design:
     method: simons-two-stage-design
     by: b1852a99
+  simon-makuch estimator:
+    method: kaplan-meier-estimator
+    variant: simon-makuch time-dependent exposure
+    by: b1852a99
   simon's two-stage design:
     method: ''
     by: b1852a99
@@ -45675,6 +45996,9 @@ names:
     method: deterministic-sensitivity-analysis
     variant: two-way
     by: b1852a99
+  twostep cluster analysis:
+    method: two-step-cluster-analysis
+    by: b1852a99
   type ii anova:
     method: anova
     variant: type ii sums of squares
@@ -46768,6 +47092,70 @@ names:
     method: recurrence-network-analysis
     by: b1852a99
 variant_names:
+  accelerated-failure-time-model:
+    for censored missing values:
+      variant: ''
+      by: a11fc3a8
+    generalised gamma:
+      variant: generalized-gamma-distribution
+      by: a11fc3a8
+    generalized gamma:
+      variant: generalized-gamma-distribution
+      by: a11fc3a8
+    interval censoring:
+      variant: interval-censoring
+      by: a11fc3a8
+    interval-censored:
+      variant: interval-censoring
+      by: a11fc3a8
+    iterative imputation for censoring:
+      method: censored-value-imputation
+      by: a11fc3a8
+    log-logistic:
+      variant: log-logistic-distribution
+      by: a11fc3a8
+    log-normal:
+      variant: lognormal-distribution
+      by: a11fc3a8
+    lognormal:
+      variant: lognormal-distribution
+      by: a11fc3a8
+    mixed-effects:
+      variant: mixed-effects
+      by: a11fc3a8
+    nested random effects:
+      variant: mixed-effects
+      by: a11fc3a8
+    penalised:
+      variant: penalized
+      by: a11fc3a8
+    repeated measurements:
+      variant: mixed-effects
+      by: a11fc3a8
+    robust standard errors:
+      variant: robust-standard-errors
+      by: a11fc3a8
+    robust variance:
+      variant: robust-standard-errors
+      by: a11fc3a8
+    shared frailty:
+      variant: shared-frailty
+      by: a11fc3a8
+    stratified by sex:
+      variant: ''
+      by: a11fc3a8
+    time-varying covariates:
+      variant: time-varying-covariates
+      by: a11fc3a8
+    weibull:
+      variant: weibull-distribution
+      by: a11fc3a8
+    weibull distribution:
+      variant: weibull-distribution
+      by: a11fc3a8
+    weighted least squares:
+      method: semiparametric-aft-model
+      by: a11fc3a8
   age-period-cohort-model:
     age-period only:
       variant: age-period-model
@@ -48445,6 +48833,61 @@ variant_names:
     within strata and psu:
       variant: survey-bootstrap-weights
       by: a11fc3a8
+  calibration-curve:
+    bootstrap:
+      variant: bootstrap-optimism-corrected
+      by: a11fc3a8
+    bootstrap bias-corrected:
+      variant: bootstrap-optimism-corrected
+      by: a11fc3a8
+    bootstrap optimism correction:
+      variant: bootstrap-optimism-corrected
+      by: a11fc3a8
+    bootstrap resampling:
+      variant: bootstrap-optimism-corrected
+      by: a11fc3a8
+    bootstrap-corrected:
+      variant: bootstrap-optimism-corrected
+      by: a11fc3a8
+    bootstrapped:
+      variant: bootstrap-optimism-corrected
+      by: a11fc3a8
+    bootstrapping:
+      variant: bootstrap-optimism-corrected
+      by: a11fc3a8
+    brier score:
+      method: brier-score
+      by: a11fc3a8
+    calibration slope:
+      method: calibration-slope
+      by: a11fc3a8
+    calibration slope and intercept:
+      method: calibration-slope
+      by: a11fc3a8
+    calibration-in-the-large:
+      method: calibration-in-the-large
+      by: a11fc3a8
+    efron-gong bootstrap:
+      variant: bootstrap-optimism-corrected
+      by: a11fc3a8
+    loess smoothed:
+      variant: loess-smoothed
+      by: a11fc3a8
+    loess smoothing:
+      variant: loess-smoothed
+      by: a11fc3a8
+    loess-smoothed:
+      variant: loess-smoothed
+      by: a11fc3a8
+    lowess smoothing:
+      variant: loess-smoothed
+      by: a11fc3a8
+    smoothing-spline:
+      variant: spline-smoothed
+      by: a11fc3a8
+    time-specific:
+      variant: time-specific-survival
+      by: a11fc3a8
   chi-square-test:
     accounting for hierarchical data:
       method: rao-scott-chi-square-test
@@ -48863,6 +49306,58 @@ variant_names:
       by: a11fc3a8
     weighted and unweighted:
       variant: weighted-kappa
+      by: a11fc3a8
+  competing-risks-analysis:
+    bootstrap standard errors:
+      variant: bootstrap-standard-errors
+      by: a11fc3a8
+    cause-specific:
+      variant: cause-specific-hazards
+      by: a11fc3a8
+    cause-specific hazards:
+      variant: cause-specific-hazards
+      by: a11fc3a8
+    cox regression:
+      variant: cause-specific-hazards
+      by: a11fc3a8
+    cumulative incidence:
+      method: cumulative-incidence-function
+      by: a11fc3a8
+    data augmentation:
+      variant: lunn-mcneil-data-augmentation
+      by: a11fc3a8
+    data augmentation (lunn-mcneil):
+      variant: lunn-mcneil-data-augmentation
+      by: a11fc3a8
+    gray's test:
+      method: grays-test
+      by: a11fc3a8
+    lunn-mcneil augmentation:
+      variant: lunn-mcneil-data-augmentation
+      by: a11fc3a8
+    lunn-mcneil augmented data:
+      variant: lunn-mcneil-data-augmentation
+      by: a11fc3a8
+    lunn-mcneil data augmentation:
+      variant: lunn-mcneil-data-augmentation
+      by: a11fc3a8
+    marginal model:
+      variant: marginal-model
+      by: a11fc3a8
+    per-lesion clustering:
+      variant: clustered-observations
+      by: a11fc3a8
+    piecewise-constant baseline hazard:
+      variant: piecewise-constant-baseline-hazard
+      by: a11fc3a8
+    smoothed annual hazards:
+      variant: smoothed-hazards
+      by: a11fc3a8
+    stratified:
+      variant: stratified
+      by: a11fc3a8
+    weighted:
+      variant: weighted
       by: a11fc3a8
   compositional-data-analysis:
     additive log-ratio:
@@ -49468,6 +49963,9 @@ variant_names:
     attained age time scale:
       variant: age-time-scale
       by: a11fc3a8
+    attained age time-axis:
+      variant: age-time-scale
+      by: a11fc3a8
     attained age time-scale:
       variant: age-time-scale
       by: a11fc3a8
@@ -49531,6 +50029,9 @@ variant_names:
     breslow ties method:
       variant: breslow-ties
       by: a11fc3a8
+    calendar age timescale:
+      variant: age-time-scale
+      by: a11fc3a8
     calendar time scale:
       variant: calendar-time-scale
       by: a11fc3a8
@@ -49564,6 +50065,9 @@ variant_names:
     cause-specific:
       variant: cause-specific-hazards
       by: a11fc3a8
+    cause-specific competing risks:
+      variant: cause-specific-hazards
+      by: a11fc3a8
     cause-specific hazard:
       variant: cause-specific-hazards
       by: a11fc3a8
@@ -49589,6 +50093,9 @@ variant_names:
       variant: robust-standard-errors
       by: a11fc3a8
     clustered by facility:
+      variant: robust-standard-errors
+      by: a11fc3a8
+    clustered by practice:
       variant: robust-standard-errors
       by: a11fc3a8
     clustered matched pairs:
@@ -49624,6 +50131,9 @@ variant_names:
     competing events censored:
       variant: cause-specific-hazards
       by: a11fc3a8
+    competing mortality adjustment:
+      variant: cause-specific-hazards
+      by: a11fc3a8
     competing risk:
       variant: cause-specific-hazards
       by: a11fc3a8
@@ -49633,7 +50143,13 @@ variant_names:
     competing risks:
       variant: cause-specific-hazards
       by: a11fc3a8
+    competing risks (lunn-mcneil):
+      variant: augmented-data-competing-risks
+      by: a11fc3a8
     competing risks censored:
+      variant: cause-specific-hazards
+      by: a11fc3a8
+    competing risks framework:
       variant: cause-specific-hazards
       by: a11fc3a8
     complex survey design:
@@ -49655,6 +50171,9 @@ variant_names:
       variant: conditional-matched-sets
       by: a11fc3a8
     constant risk period:
+      variant: constant-time-at-risk
+      by: a11fc3a8
+    constant survival time:
       variant: constant-time-at-risk
       by: a11fc3a8
     constant time:
@@ -49699,6 +50218,9 @@ variant_names:
     duplicated data:
       variant: augmented-data-competing-risks
       by: a11fc3a8
+    duplication method:
+      variant: augmented-data-competing-risks
+      by: a11fc3a8
     duplication method competing risks:
       variant: augmented-data-competing-risks
       by: a11fc3a8
@@ -49713,6 +50235,9 @@ variant_names:
       by: a11fc3a8
     elastic net penalty:
       method: elastic-net-regression
+      by: a11fc3a8
+    equal follow-up time (prevalence ratios):
+      variant: constant-time-at-risk
       by: a11fc3a8
     excess relative risk model:
       method: excess-relative-risk-model
@@ -49738,6 +50263,9 @@ variant_names:
     fixed follow-up time:
       variant: constant-time-at-risk
       by: a11fc3a8
+    floating absolute risk:
+      method: floating-absolute-risk
+      by: a11fc3a8
     floating absolute risks:
       method: floating-absolute-risk
       by: a11fc3a8
@@ -49752,6 +50280,9 @@ variant_names:
       by: a11fc3a8
     forward conditional selection:
       method: stepwise-selection
+      by: a11fc3a8
+    forward elimination:
+      variant: stepwise-selection
       by: a11fc3a8
     forward selection:
       method: stepwise-selection
@@ -49801,6 +50332,9 @@ variant_names:
     hierarchical model:
       method: frailty-model
       by: a11fc3a8
+    hierarchical modelling:
+      method: frailty-model
+      by: a11fc3a8
     inflection point:
       variant: piecewise-threshold
       by: a11fc3a8
@@ -49815,6 +50349,9 @@ variant_names:
       by: a11fc3a8
     interaction tests:
       variant: ''
+      by: a11fc3a8
+    interaction with landmark time:
+      method: landmark-analysis
       by: a11fc3a8
     interaction with time for non-proportional hazards:
       variant: time-varying-coefficients
@@ -49835,6 +50372,12 @@ variant_names:
       variant: inverse-probability-weighted
       by: a11fc3a8
     inverse probability weighting:
+      variant: inverse-probability-weighted
+      by: a11fc3a8
+    inverse probability weighting for censoring:
+      variant: inverse-probability-weighted
+      by: a11fc3a8
+    inverse probability weights:
       variant: inverse-probability-weighted
       by: a11fc3a8
     inverse subcohort weighting:
@@ -49873,6 +50416,9 @@ variant_names:
     landmark design:
       method: landmark-analysis
       by: a11fc3a8
+    landmark-stratified supermodel:
+      method: landmark-analysis
+      by: a11fc3a8
     lasso penalised:
       method: lasso-regression
       by: a11fc3a8
@@ -49881,6 +50427,9 @@ variant_names:
       by: a11fc3a8
     left truncation:
       variant: delayed-entry
+      by: a11fc3a8
+    left-truncated age timescale:
+      variant: age-time-scale
       by: a11fc3a8
     left-truncated entry:
       variant: delayed-entry
@@ -50029,6 +50578,9 @@ variant_names:
     prevalence ratios:
       variant: constant-time-at-risk
       by: a11fc3a8
+    profile likelihood threshold:
+      variant: piecewise-threshold
+      by: a11fc3a8
     propensity score adjusted:
       variant: propensity-score-adjusted
       by: a11fc3a8
@@ -50051,6 +50603,9 @@ variant_names:
       variant: prentice-williams-peterson-recurrent-events
       by: a11fc3a8
     quadratic term:
+      variant: quadratic-terms
+      by: a11fc3a8
+    quadratic terms:
       variant: quadratic-terms
       by: a11fc3a8
     random effect:
@@ -50077,6 +50632,9 @@ variant_names:
     random effects (center-level):
       method: frailty-model
       by: a11fc3a8
+    random effects (frailty):
+      method: frailty-model
+      by: a11fc3a8
     random intercept:
       method: frailty-model
       by: a11fc3a8
@@ -50094,6 +50652,9 @@ variant_names:
       by: a11fc3a8
     restricted cubic splines:
       variant: restricted-cubic-splines
+      by: a11fc3a8
+    robust score test:
+      variant: robust-standard-errors
       by: a11fc3a8
     robust standard errors:
       variant: robust-standard-errors
@@ -50116,6 +50677,9 @@ variant_names:
     separate by subtype:
       variant: ''
       by: a11fc3a8
+    separate per timepoint:
+      variant: ''
+      by: a11fc3a8
     separate transitions:
       method: multistate-model
       by: a11fc3a8
@@ -50134,6 +50698,9 @@ variant_names:
     sibling analysis:
       variant: conditional-matched-sets
       by: a11fc3a8
+    sibling cluster random effects:
+      method: frailty-model
+      by: a11fc3a8
     sibling matched sets:
       variant: conditional-matched-sets
       by: a11fc3a8
@@ -50149,8 +50716,14 @@ variant_names:
     split follow-up periods:
       variant: time-varying-coefficients
       by: a11fc3a8
+    staggered entry:
+      variant: delayed-entry
+      by: a11fc3a8
     standardized absolute risks:
       variant: standardized-absolute-risks
+      by: a11fc3a8
+    step-down selection:
+      variant: stepwise-selection
       by: a11fc3a8
     stepwise:
       method: stepwise-selection
@@ -50230,6 +50803,9 @@ variant_names:
     stratified by gender:
       variant: stratified
       by: a11fc3a8
+    stratified by matched pair:
+      variant: conditional-matched-sets
+      by: a11fc3a8
     stratified by matching:
       variant: conditional-matched-sets
       by: a11fc3a8
@@ -50260,6 +50836,9 @@ variant_names:
     stratified by subgroup:
       variant: ''
       by: a11fc3a8
+    stratified by t stage:
+      variant: stratified
+      by: a11fc3a8
     stratified by tertiles:
       variant: ''
       by: a11fc3a8
@@ -50273,6 +50852,9 @@ variant_names:
       variant: conditional-matched-sets
       by: a11fc3a8
     stratified subgroup analyses:
+      variant: ''
+      by: a11fc3a8
+    stratified subsamples:
       variant: ''
       by: a11fc3a8
     stratified time intervals:
@@ -50329,6 +50911,12 @@ variant_names:
     time-fixed exposure:
       variant: ''
       by: a11fc3a8
+    time-interaction terms:
+      variant: time-varying-coefficients
+      by: a11fc3a8
+    time-split interactions:
+      variant: time-varying-coefficients
+      by: a11fc3a8
     time-stratified hazard ratios:
       variant: time-varying-coefficients
       by: a11fc3a8
@@ -50346,6 +50934,9 @@ variant_names:
       by: a11fc3a8
     time-varying coefficients:
       variant: time-varying-coefficients
+      by: a11fc3a8
+    time-varying confounders:
+      variant: time-varying-covariates
       by: a11fc3a8
     time-varying covariate:
       variant: time-varying-covariates
@@ -50415,6 +51006,9 @@ variant_names:
       by: a11fc3a8
     weighted (smr weighting):
       variant: inverse-probability-weighted
+      by: a11fc3a8
+    with interactions:
+      variant: ''
       by: a11fc3a8
   cross-lagged-panel-model:
     bayesian:
@@ -50905,6 +51499,79 @@ variant_names:
     weighted:
       variant: weighted
       by: a11fc3a8
+  differential-abundance-analysis:
+    adjusted for batch and antibiotics:
+      variant: covariate-adjusted
+      by: a11fc3a8
+    ancom:
+      method: ancom
+      by: a11fc3a8
+    ancom-bc2:
+      method: ancom-bc
+      by: a11fc3a8
+    bayesian negative binomial:
+      method: bayesian-negative-binomial-regression
+      by: a11fc3a8
+    compositional (aldex2):
+      method: aldex2
+      by: a11fc3a8
+    compositional data:
+      variant: compositionally-aware
+      by: a11fc3a8
+    consensus of five methods:
+      variant: multi-method-consensus
+      by: a11fc3a8
+    css normalisation:
+      variant: css-normalized
+      by: a11fc3a8
+    deseq2:
+      method: deseq2
+      by: a11fc3a8
+    differential ranking:
+      method: songbird-multinomial-regression
+      by: a11fc3a8
+    edger:
+      method: edger
+      by: a11fc3a8
+    edger/deseq:
+      method: edger
+      by: a11fc3a8
+    linda:
+      method: linda
+      by: a11fc3a8
+    log2 fold change:
+      variant: ''
+      by: a11fc3a8
+    longitudinal:
+      variant: longitudinal
+      by: a11fc3a8
+    metagenomeseq:
+      method: metagenomeseq
+      by: a11fc3a8
+    metagenomeseq css normalization:
+      method: metagenomeseq
+      by: a11fc3a8
+    multiple methods consensus:
+      variant: multi-method-consensus
+      by: a11fc3a8
+    negative binomial:
+      method: negative-binomial-regression
+      by: a11fc3a8
+    non-parametric:
+      variant: nonparametric
+      by: a11fc3a8
+    random effect:
+      variant: mixed-effects
+      by: a11fc3a8
+    random intercept:
+      variant: mixed-effects
+      by: a11fc3a8
+    wald test:
+      variant: wald-test
+      by: a11fc3a8
+    welch's t test:
+      method: t-test
+      by: a11fc3a8
   differential-expression-analysis:
     adjusted p-values:
       variant: ''
@@ -51053,6 +51720,76 @@ variant_names:
       by: a11fc3a8
     weighted average:
       variant: ''
+      by: a11fc3a8
+  distributed-lag-non-linear-model:
+    b-spline cross-basis:
+      variant: b-spline-basis
+      by: a11fc3a8
+    combined with logistic regression:
+      variant: logistic-outcome
+      by: a11fc3a8
+    constrained and unconstrained:
+      variant: unconstrained-lag
+      by: a11fc3a8
+    cross-basis:
+      variant: ''
+      by: a11fc3a8
+    linear lag-response:
+      variant: linear-lag-response
+      by: a11fc3a8
+    logistic outcome:
+      variant: logistic-outcome
+      by: a11fc3a8
+    natural cubic spline crossbasis:
+      variant: natural-spline-basis
+      by: a11fc3a8
+    natural cubic spline lag:
+      variant: natural-spline-lag-response
+      by: a11fc3a8
+    natural cubic spline lag-response:
+      variant: natural-spline-lag-response
+      by: a11fc3a8
+    natural cubic splines:
+      variant: natural-spline-basis
+      by: a11fc3a8
+    natural spline lag function:
+      variant: natural-spline-lag-response
+      by: a11fc3a8
+    natural splines:
+      variant: natural-spline-basis
+      by: a11fc3a8
+    penalised and unpenalised:
+      variant: penalized-dlnm
+      by: a11fc3a8
+    poisson:
+      variant: poisson-outcome
+      by: a11fc3a8
+    polynomial:
+      variant: polynomial-lag-response
+      by: a11fc3a8
+    polynomial lag structure:
+      variant: polynomial-lag-response
+      by: a11fc3a8
+    polynomial lag-response:
+      variant: polynomial-lag-response
+      by: a11fc3a8
+    quasi-poisson:
+      variant: quasi-poisson-outcome
+      by: a11fc3a8
+    random effect per twin pair:
+      variant: mixed-effects-dlnm
+      by: a11fc3a8
+    stratified:
+      variant: ''
+      by: a11fc3a8
+    time-varying exposure:
+      variant: ''
+      by: a11fc3a8
+    unconstrained:
+      variant: unconstrained-lag
+      by: a11fc3a8
+    unconstrained lags:
+      variant: unconstrained-lag
       by: a11fc3a8
   dunns-test:
     benjamini-hochberg correction:
@@ -51265,11 +52002,29 @@ variant_names:
       variant: weighted-least-squares-estimation
       by: a11fc3a8
   false-discovery-rate-correction:
+    adaptive:
+      variant: adaptive-linear-step-up
+      by: a11fc3a8
+    adaptive linear step-up:
+      variant: adaptive-linear-step-up
+      by: a11fc3a8
+    bacon p-value adjustment:
+      method: bacon-inflation-correction
+      by: a11fc3a8
     bayesian:
+      variant: bayesian-fdr
+      by: a11fc3a8
+    bayesian fdr:
       variant: bayesian-fdr
       by: a11fc3a8
     benjamini-hochberg:
       variant: benjamini-hochberg
+      by: a11fc3a8
+    benjamini-krieger-yekutieli:
+      variant: two-stage-benjamini-krieger-yekutieli
+      by: a11fc3a8
+    benjamini-krieger-yekutieli two-stage:
+      variant: two-stage-benjamini-krieger-yekutieli
       by: a11fc3a8
     benjamini-yekutieli:
       variant: benjamini-yekutieli
@@ -51277,11 +52032,56 @@ variant_names:
     discrete fdr:
       variant: discrete-fdr
       by: a11fc3a8
+    hierarchical correction:
+      variant: hierarchical-fdr
+      by: a11fc3a8
+    hochberg:
+      variant: benjamini-hochberg
+      by: a11fc3a8
+    label permutation:
+      variant: permutation-based-fdr
+      by: a11fc3a8
+    peak calling:
+      variant: ''
+      by: a11fc3a8
+    permutation-based:
+      variant: permutation-based-fdr
+      by: a11fc3a8
     q-value:
       variant: storey-q-value
       by: a11fc3a8
+    q-value (storey):
+      variant: storey-q-value
+      by: a11fc3a8
+    q-value method:
+      variant: storey-q-value
+      by: a11fc3a8
+    q-values:
+      variant: storey-q-value
+      by: a11fc3a8
+    sharpened q-values:
+      variant: two-stage-benjamini-krieger-yekutieli
+      by: a11fc3a8
+    simes:
+      method: simes-procedure
+      by: a11fc3a8
     simes method:
       variant: benjamini-hochberg
+      by: a11fc3a8
+    simes-benjamini-hochberg:
+      variant: benjamini-hochberg
+      by: a11fc3a8
+    simes' procedure:
+      method: simes-procedure
+      by: a11fc3a8
+    step-down procedure:
+      variant: step-down-fdr
+      by: a11fc3a8
+    storey:
+      variant: storey-q-value
+      by: a11fc3a8
+    storey approach:
+      variant: storey-q-value
       by: a11fc3a8
     storey q-value:
       variant: storey-q-value
@@ -51289,11 +52089,17 @@ variant_names:
     storey q-values:
       variant: storey-q-value
       by: a11fc3a8
+    two-stage:
+      variant: two-stage-benjamini-krieger-yekutieli
+      by: a11fc3a8
     two-stage benjamini-krieger-yekutieli:
       variant: two-stage-benjamini-krieger-yekutieli
       by: a11fc3a8
     two-stage step-up:
       variant: two-stage-benjamini-krieger-yekutieli
+      by: a11fc3a8
+    weighted:
+      variant: weighted-fdr
       by: a11fc3a8
   fine-gray-regression:
     age as timescale:
@@ -51622,6 +52428,64 @@ variant_names:
       by: a11fc3a8
     time-varying covariates:
       variant: time-varying-confounding
+      by: a11fc3a8
+  gene-set-enrichment-analysis:
+    competitive (camera):
+      method: camera-gene-set-test
+      by: a11fc3a8
+    competitive (magma):
+      method: magma-gene-based-analysis
+      by: a11fc3a8
+    cpg-number bias adjustment:
+      variant: probe-number-bias-adjustment
+      by: a11fc3a8
+    go and kegg:
+      variant: ''
+      by: a11fc3a8
+    go/kegg enrichment:
+      variant: ''
+      by: a11fc3a8
+    go/kegg gene sets:
+      variant: ''
+      by: a11fc3a8
+    hypergeometric:
+      method: hypergeometric-test
+      by: a11fc3a8
+    hypergeometric test:
+      method: hypergeometric-test
+      by: a11fc3a8
+    lipid sets:
+      variant: ''
+      by: a11fc3a8
+    magenta:
+      method: magenta
+      by: a11fc3a8
+    magma:
+      method: magma-gene-based-analysis
+      by: a11fc3a8
+    over-representation:
+      method: hypergeometric-test
+      by: a11fc3a8
+    permutation correction:
+      variant: permutation-based
+      by: a11fc3a8
+    permutation-based:
+      variant: permutation-based
+      by: a11fc3a8
+    pre-ranked:
+      variant: pre-ranked
+      by: a11fc3a8
+    probe-number bias correction:
+      variant: probe-number-bias-adjustment
+      by: a11fc3a8
+    setrank:
+      method: setrank
+      by: a11fc3a8
+    single-sample:
+      method: single-sample-gene-set-enrichment-analysis
+      by: a11fc3a8
+    wilcoxon rank sum:
+      variant: wilcoxon-rank-sum
       by: a11fc3a8
   generalized-additive-mixed-model:
     ar(1) correlation:
@@ -54269,6 +55133,9 @@ variant_names:
     benjamini-hochberg correction:
       method: false-discovery-rate-correction
       by: a11fc3a8
+    benjamini-hochberg fdr correction:
+      method: false-discovery-rate-correction
+      by: a11fc3a8
     bonferroni adjustment:
       method: bonferroni-correction
       by: a11fc3a8
@@ -54282,6 +55149,12 @@ variant_names:
       method: bonferroni-correction
       by: a11fc3a8
     bonferroni post hoc comparisons:
+      method: bonferroni-correction
+      by: a11fc3a8
+    bonferroni post-hoc:
+      method: bonferroni-correction
+      by: a11fc3a8
+    bonferroni-adjusted pairwise:
       method: bonferroni-correction
       by: a11fc3a8
     bonferroni-adjusted post hoc:
@@ -54299,8 +55172,14 @@ variant_names:
     bonferroni-holm correction:
       method: holm-correction
       by: a11fc3a8
+    bootstrapped:
+      variant: bootstrap-p-value
+      by: a11fc3a8
     design-based:
       variant: survey-weighted
+      by: a11fc3a8
+    dunn correction:
+      method: dunns-test
       by: a11fc3a8
     dunn post hoc:
       method: dunns-test
@@ -54308,7 +55187,13 @@ variant_names:
     dunn post-hoc:
       method: dunns-test
       by: a11fc3a8
+    dunn post-hoc test:
+      method: dunns-test
+      by: a11fc3a8
     dunn post-test:
+      method: dunns-test
+      by: a11fc3a8
+    dunn-bonferroni pairwise comparisons:
       method: dunns-test
       by: a11fc3a8
     dunn-bonferroni post hoc:
@@ -54321,6 +55206,9 @@ variant_names:
       method: dunns-test
       by: a11fc3a8
     dunn's post hoc correction:
+      method: dunns-test
+      by: a11fc3a8
+    dunn's post hoc test:
       method: dunns-test
       by: a11fc3a8
     dunn's post-hoc:
@@ -54338,22 +55226,55 @@ variant_names:
     fdr adjustment:
       method: false-discovery-rate-correction
       by: a11fc3a8
+    fdr correction:
+      method: false-discovery-rate-correction
+      by: a11fc3a8
+    feature ranking:
+      variant: ''
+      by: a11fc3a8
     holm adjustment:
       method: holm-correction
+      by: a11fc3a8
+    mann-whitney post hoc:
+      method: mann-whitney-u-test
+      by: a11fc3a8
+    monte carlo simulation:
+      variant: monte-carlo-p-value
       by: a11fc3a8
     müller-dunn post-hoc:
       method: dunns-test
       by: a11fc3a8
+    multiple comparison correction:
+      method: multiple-testing-correction
+      by: a11fc3a8
     multiple comparisons:
       method: post-hoc-pairwise-comparisons
       by: a11fc3a8
+    multiple comparisons on rank sums:
+      method: dunns-test
+      by: a11fc3a8
+    multiplicity adjusted:
+      method: multiple-testing-correction
+      by: a11fc3a8
     multiplicity adjustment:
       method: multiple-testing-correction
+      by: a11fc3a8
+    nemenyi post-hoc:
+      method: nemenyi-test
+      by: a11fc3a8
+    newman-keuls post hoc:
+      method: student-newman-keuls-test
       by: a11fc3a8
     pairwise:
       method: post-hoc-pairwise-comparisons
       by: a11fc3a8
     pairwise comparisons:
+      method: post-hoc-pairwise-comparisons
+      by: a11fc3a8
+    pairwise multiple comparisons:
+      method: post-hoc-pairwise-comparisons
+      by: a11fc3a8
+    post hoc:
       method: post-hoc-pairwise-comparisons
       by: a11fc3a8
     post hoc adjustments:
@@ -54364,6 +55285,9 @@ variant_names:
       by: a11fc3a8
     post hoc conover:
       method: conover-iman-test
+      by: a11fc3a8
+    post hoc dunn:
+      method: dunns-test
       by: a11fc3a8
     post hoc dunn correction:
       method: dunns-test
@@ -54380,17 +55304,26 @@ variant_names:
     post hoc dunnett's t3:
       method: dunnetts-t3-test
       by: a11fc3a8
+    post hoc mann-whitney:
+      method: mann-whitney-u-test
+      by: a11fc3a8
     post hoc multiple comparisons:
       method: post-hoc-pairwise-comparisons
       by: a11fc3a8
     post hoc pairwise comparisons:
       method: post-hoc-pairwise-comparisons
       by: a11fc3a8
+    post hoc pairwise wilcoxon:
+      method: mann-whitney-u-test
+      by: a11fc3a8
     post hoc tests:
       method: post-hoc-pairwise-comparisons
       by: a11fc3a8
     post hoc tukey test:
       method: tukeys-hsd-test
+      by: a11fc3a8
+    post-hoc comparisons:
+      method: post-hoc-pairwise-comparisons
       by: a11fc3a8
     post-hoc dunn:
       method: dunns-test
@@ -54407,14 +55340,23 @@ variant_names:
     post-hoc tukey:
       method: tukeys-hsd-test
       by: a11fc3a8
+    repeated measures:
+      method: friedman-test
+      by: a11fc3a8
     steel-dwass post hoc:
       method: steel-dwass-test
+      by: a11fc3a8
+    step-down tukey correction:
+      method: tukeys-hsd-test
       by: a11fc3a8
     survey-weighted:
       variant: survey-weighted
       by: a11fc3a8
     tie-corrected:
       variant: tie-corrected
+      by: a11fc3a8
+    trend test:
+      method: trend-test
       by: a11fc3a8
     tukey post hoc:
       method: tukeys-hsd-test
@@ -60524,6 +61466,9 @@ variant_names:
       method: stouffers-method
       by: a11fc3a8
   multinomial-logistic-regression:
+    accounting for class uncertainty:
+      method: three-step-latent-class-regression
+      by: a11fc3a8
     average marginal effects:
       variant: marginal-effects
       by: a11fc3a8
@@ -60532,6 +61477,12 @@ variant_names:
       by: a11fc3a8
     backward stepwise selection:
       variant: backward-elimination
+      by: a11fc3a8
+    bias-adjusted 3-step method:
+      method: three-step-latent-class-regression
+      by: a11fc3a8
+    block-wise variable selection:
+      variant: hierarchical-block-entry
       by: a11fc3a8
     bootstrap standard errors:
       variant: bootstrap-inference
@@ -60545,6 +61496,9 @@ variant_names:
     class-membership probabilities as predictors:
       variant: class-probability-predictors
       by: a11fc3a8
+    cluster design:
+      variant: complex-survey-design
+      by: a11fc3a8
     cluster robust standard errors:
       variant: cluster-robust-standard-errors
       by: a11fc3a8
@@ -60553,6 +61507,9 @@ variant_names:
       by: a11fc3a8
     cluster-adjusted standard errors:
       variant: cluster-robust-standard-errors
+      by: a11fc3a8
+    cluster-adjusted survey standard errors:
+      variant: complex-survey-design
       by: a11fc3a8
     cluster-robust standard errors:
       variant: cluster-robust-standard-errors
@@ -60563,16 +61520,25 @@ variant_names:
     clustered standard errors:
       variant: cluster-robust-standard-errors
       by: a11fc3a8
+    clustered stratified design:
+      variant: complex-survey-design
+      by: a11fc3a8
     clustering:
       variant: cluster-robust-standard-errors
       by: a11fc3a8
     complex cluster design:
       variant: complex-survey-design
       by: a11fc3a8
+    complex sampling:
+      variant: complex-survey-design
+      by: a11fc3a8
     complex sampling design:
       variant: complex-survey-design
       by: a11fc3a8
     complex survey design:
+      variant: complex-survey-design
+      by: a11fc3a8
+    complex survey sampling:
       variant: complex-survey-design
       by: a11fc3a8
     complex survey weights:
@@ -60599,17 +61565,26 @@ variant_names:
     forward stepwise selection:
       variant: forward-selection
       by: a11fc3a8
+    gee clustered:
+      method: multinomial-generalized-estimating-equations
+      by: a11fc3a8
     generalized estimating equations:
       method: multinomial-generalized-estimating-equations
       by: a11fc3a8
     generalized linear mixed model:
       method: multinomial-logistic-mixed-model
       by: a11fc3a8
+    generalized log-linear:
+      method: log-linear-model
+      by: a11fc3a8
     generalized logit:
       variant: ''
       by: a11fc3a8
     hierarchical:
       method: multinomial-logistic-mixed-model
+      by: a11fc3a8
+    hierarchical entry:
+      variant: hierarchical-block-entry
       by: a11fc3a8
     hyperparameter tuning:
       variant: ''
@@ -60620,10 +61595,16 @@ variant_names:
     interaction:
       variant: interaction-terms
       by: a11fc3a8
+    interaction term:
+      variant: interaction-terms
+      by: a11fc3a8
     interaction terms:
       variant: interaction-terms
       by: a11fc3a8
     inverse probability weighted:
+      variant: inverse-probability-weighted
+      by: a11fc3a8
+    inverse probability weights:
       variant: inverse-probability-weighted
       by: a11fc3a8
     linear spline:
@@ -60635,6 +61616,9 @@ variant_names:
     marginal effects:
       variant: marginal-effects
       by: a11fc3a8
+    marginal standardization:
+      variant: marginal-effects
+      by: a11fc3a8
     mixed-effects:
       method: multinomial-logistic-mixed-model
       by: a11fc3a8
@@ -60644,13 +61628,25 @@ variant_names:
     nested models:
       variant: ''
       by: a11fc3a8
+    one-step latent class covariates:
+      method: latent-class-analysis
+      by: a11fc3a8
+    ordinal and nominal:
+      variant: ''
+      by: a11fc3a8
     penalised (elastic net):
       method: elastic-net-regression
       by: a11fc3a8
     random commune effect:
       method: multinomial-logistic-mixed-model
       by: a11fc3a8
+    random effect:
+      method: multinomial-logistic-mixed-model
+      by: a11fc3a8
     random effects:
+      method: multinomial-logistic-mixed-model
+      by: a11fc3a8
+    random effects for site:
       method: multinomial-logistic-mixed-model
       by: a11fc3a8
     random intercept:
@@ -60658,6 +61654,12 @@ variant_names:
       by: a11fc3a8
     random school effect:
       method: multinomial-logistic-mixed-model
+      by: a11fc3a8
+    repeated measures:
+      variant: cluster-robust-standard-errors
+      by: a11fc3a8
+    repeated measures clustering:
+      variant: cluster-robust-standard-errors
       by: a11fc3a8
     robust standard errors:
       variant: robust-standard-errors
@@ -60671,10 +61673,16 @@ variant_names:
     stability-based variable selection:
       method: stability-selection
       by: a11fc3a8
+    standardized to birth cohort:
+      variant: ''
+      by: a11fc3a8
     stepwise:
       variant: stepwise-selection
       by: a11fc3a8
     stepwise backward elimination:
+      variant: backward-elimination
+      by: a11fc3a8
+    stepwise backward selection:
       variant: backward-elimination
       by: a11fc3a8
     stepwise selection:
@@ -60683,8 +61691,20 @@ variant_names:
     stratified:
       variant: stratified
       by: a11fc3a8
+    stratified clustered design:
+      variant: complex-survey-design
+      by: a11fc3a8
+    stratified design:
+      variant: complex-survey-design
+      by: a11fc3a8
     survey design:
       variant: complex-survey-design
+      by: a11fc3a8
+    survey design weights:
+      variant: survey-weighted
+      by: a11fc3a8
+    survey sampling weights:
+      variant: survey-weighted
       by: a11fc3a8
     survey weighted:
       variant: survey-weighted
@@ -60698,6 +61718,9 @@ variant_names:
     taylor linearization variance:
       variant: complex-survey-design
       by: a11fc3a8
+    three-step:
+      method: three-step-latent-class-regression
+      by: a11fc3a8
     three-step approach:
       method: three-step-latent-class-regression
       by: a11fc3a8
@@ -60710,11 +61733,17 @@ variant_names:
     time-varying predictor:
       variant: time-varying-covariates
       by: a11fc3a8
+    trend evaluation:
+      variant: ''
+      by: a11fc3a8
     via neural network:
       variant: ''
       by: a11fc3a8
     weighted:
       variant: weighted
+      by: a11fc3a8
+    weighted by class probabilities:
+      variant: class-probability-weighted
       by: a11fc3a8
     weighted by class probability:
       variant: weighted
@@ -63363,6 +64392,49 @@ variant_names:
     weighted and unweighted:
       variant: weighted
       by: a11fc3a8
+  polynomial-regression:
+    correlated errors:
+      method: generalized-least-squares
+      by: a11fc3a8
+    cubic:
+      variant: cubic
+      by: a11fc3a8
+    orthogonal polynomial:
+      variant: orthogonal-polynomials
+      by: a11fc3a8
+    polynomial regression:
+      variant: ''
+      by: a11fc3a8
+    quadratic:
+      variant: quadratic
+      by: a11fc3a8
+    quadratic age term:
+      variant: quadratic
+      by: a11fc3a8
+    quadratic decay:
+      variant: quadratic
+      by: a11fc3a8
+    quadratic extrapolation:
+      variant: quadratic
+      by: a11fc3a8
+    quadratic term:
+      variant: quadratic
+      by: a11fc3a8
+    quadratic terms:
+      variant: quadratic
+      by: a11fc3a8
+    quadratic time trend:
+      variant: quadratic
+      by: a11fc3a8
+    response surface:
+      variant: response-surface
+      by: a11fc3a8
+    robust standard errors:
+      variant: robust-standard-errors
+      by: a11fc3a8
+    squared and cubic:
+      variant: cubic
+      by: a11fc3a8
   post-hoc-pairwise-comparisons:
     adjusted p-values:
       variant: multiplicity-adjusted
@@ -63504,6 +64576,18 @@ variant_names:
     aitchison distance:
       variant: clr-transformed
       by: a11fc3a8
+    ancestry:
+      variant: ''
+      by: a11fc3a8
+    ancestry-informative:
+      variant: ''
+      by: a11fc3a8
+    axis rotation:
+      variant: component-rotation
+      by: a11fc3a8
+    biplot for outliers:
+      variant: ''
+      by: a11fc3a8
     bray-curtis dissimilarity:
       method: principal-coordinates-analysis
       by: a11fc3a8
@@ -63522,6 +64606,21 @@ variant_names:
     clr-transformed:
       variant: clr-transformed
       by: a11fc3a8
+    compcor noise reduction:
+      variant: compcor
+      by: a11fc3a8
+    denoising of images:
+      variant: ''
+      by: a11fc3a8
+    epistructure:
+      variant: epistructure
+      by: a11fc3a8
+    factor analysis:
+      method: exploratory-factor-analysis
+      by: a11fc3a8
+    factor scores:
+      variant: ''
+      by: a11fc3a8
     famd:
       method: factor-analysis-of-mixed-data
       by: a11fc3a8
@@ -63534,14 +64633,26 @@ variant_names:
     genetic principal components:
       variant: ''
       by: a11fc3a8
+    genetic relationship matrix:
+      variant: genetic-relationship-matrix
+      by: a11fc3a8
     imputation of missing values:
       method: pca-imputation
+      by: a11fc3a8
+    instrumental:
+      method: redundancy-analysis
+      by: a11fc3a8
+    low rank approximation:
+      variant: ''
       by: a11fc3a8
     marchenko-pastur denoising:
       variant: marchenko-pastur-denoising
       by: a11fc3a8
     mixed data:
       method: factor-analysis-of-mixed-data
+      by: a11fc3a8
+    module eigengene:
+      variant: ''
       by: a11fc3a8
     multilevel:
       variant: multilevel-pca
@@ -63558,11 +64669,17 @@ variant_names:
     of rasch residuals:
       variant: ''
       by: a11fc3a8
+    of residuals:
+      variant: residual-pca
+      by: a11fc3a8
     orthogonal rotation:
       variant: orthogonal-rotation
       by: a11fc3a8
     outlier detection:
       variant: ''
+      by: a11fc3a8
+    parallel analysis:
+      method: parallel-analysis
       by: a11fc3a8
     pareto-scaled:
       variant: pareto-scaling
@@ -63579,8 +64696,20 @@ variant_names:
     polychoric matrix:
       variant: polychoric-correlation-matrix
       by: a11fc3a8
+    procrustes bootstrapping:
+      variant: procrustes-bootstrap
+      by: a11fc3a8
     promax oblique rotation:
       variant: oblique-rotation
+      by: a11fc3a8
+    promax rotation:
+      variant: oblique-rotation
+      by: a11fc3a8
+    refactor:
+      method: refactor
+      by: a11fc3a8
+    related samples (pc-air):
+      method: pc-air
       by: a11fc3a8
     robust:
       method: robust-principal-component-analysis
@@ -63591,14 +64720,32 @@ variant_names:
     robust mahalanobis distance:
       method: robust-principal-component-analysis
       by: a11fc3a8
+    rotated:
+      variant: component-rotation
+      by: a11fc3a8
+    scaled:
+      variant: unit-variance-scaling
+      by: a11fc3a8
     separate per feature type:
       variant: ''
+      by: a11fc3a8
+    sparse:
+      method: sparse-principal-component-analysis
+      by: a11fc3a8
+    spearman correlation based:
+      variant: spearman-correlation-matrix
+      by: a11fc3a8
+    unifrac distance:
+      method: principal-coordinates-analysis
       by: a11fc3a8
     unit variance scaling:
       variant: unit-variance-scaling
       by: a11fc3a8
     varimax rotation:
       variant: varimax-rotation
+      by: a11fc3a8
+    with permutation testing:
+      variant: permutation-testing
       by: a11fc3a8
   principal-coordinates-analysis:
     aitchison distance:
@@ -65421,11 +66568,17 @@ variant_names:
     aic:
       variant: aic-criterion
       by: a11fc3a8
+    aic stopping rule:
+      variant: aic-criterion
+      by: a11fc3a8
     aic-based:
       variant: aic-criterion
       by: a11fc3a8
     aic-based backward:
       variant: backward-elimination
+      by: a11fc3a8
+    aic-based forward selection:
+      variant: forward-selection
       by: a11fc3a8
     akaike criterion:
       variant: aic-criterion
@@ -65436,20 +66589,47 @@ variant_names:
     backward:
       variant: backward-elimination
       by: a11fc3a8
+    backward and forward:
+      variant: bidirectional-selection
+      by: a11fc3a8
+    backward and forward selection:
+      variant: bidirectional-selection
+      by: a11fc3a8
+    backward deletion:
+      variant: backward-elimination
+      by: a11fc3a8
     backward elimination:
       variant: backward-elimination
       by: a11fc3a8
     backward elimination by aic:
       variant: backward-elimination
       by: a11fc3a8
+    backward elimination then forward addition:
+      variant: bidirectional-selection
+      by: a11fc3a8
+    backward-forward:
+      variant: bidirectional-selection
+      by: a11fc3a8
+    backwards:
+      variant: backward-elimination
+      by: a11fc3a8
     bi-directional elimination:
       variant: bidirectional-selection
+      by: a11fc3a8
+    bic criterion:
+      variant: bic-criterion
       by: a11fc3a8
     bic-based:
       variant: bic-criterion
       by: a11fc3a8
     bidirectional:
       variant: bidirectional-selection
+      by: a11fc3a8
+    bidirectional elimination:
+      variant: bidirectional-selection
+      by: a11fc3a8
+    bootstrap resampled:
+      variant: bootstrap-stepwise
       by: a11fc3a8
     bootstrapping:
       variant: bootstrap-stepwise
@@ -65460,6 +66640,15 @@ variant_names:
     change-in-coefficient:
       method: change-in-estimate-method
       by: a11fc3a8
+    change-in-estimate:
+      method: change-in-estimate-method
+      by: a11fc3a8
+    change-in-estimate criterion:
+      method: change-in-estimate-method
+      by: a11fc3a8
+    cox model:
+      variant: ''
+      by: a11fc3a8
     forward:
       variant: forward-selection
       by: a11fc3a8
@@ -65469,11 +66658,17 @@ variant_names:
     forward and backward:
       variant: bidirectional-selection
       by: a11fc3a8
+    forward conditional:
+      variant: forward-selection
+      by: a11fc3a8
     forward inclusion:
       variant: forward-selection
       by: a11fc3a8
     forward selection:
       variant: forward-selection
+      by: a11fc3a8
+    forward-backward:
+      variant: bidirectional-selection
       by: a11fc3a8
     hierarchical:
       variant: hierarchical-entry
@@ -65481,10 +66676,19 @@ variant_names:
     hierarchical entry:
       variant: hierarchical-entry
       by: a11fc3a8
+    interaction terms:
+      variant: ''
+      by: a11fc3a8
     likelihood ratio test:
       variant: likelihood-ratio-criterion
       by: a11fc3a8
+    likelihood-ratio:
+      variant: likelihood-ratio-criterion
+      by: a11fc3a8
     linear regression:
+      variant: ''
+      by: a11fc3a8
+    log-transformed:
       variant: ''
       by: a11fc3a8
     log-transformed outcome:
@@ -65499,14 +66703,35 @@ variant_names:
     multiple linear regression:
       variant: ''
       by: a11fc3a8
+    multivariable:
+      variant: ''
+      by: a11fc3a8
+    multivariate:
+      variant: ''
+      by: a11fc3a8
+    recursive:
+      variant: backward-elimination
+      by: a11fc3a8
     sequential forward:
       variant: forward-selection
+      by: a11fc3a8
+    sex-stratified:
+      variant: ''
+      by: a11fc3a8
+    step-down:
+      variant: backward-elimination
       by: a11fc3a8
     stepwise:
       variant: ''
       by: a11fc3a8
     stepwise selection:
       variant: ''
+      by: a11fc3a8
+    univariable:
+      variant: ''
+      by: a11fc3a8
+    wald:
+      variant: wald-criterion
       by: a11fc3a8
   structural-equation-modeling:
     asymptotically distribution-free estimation:
@@ -66732,6 +67957,25 @@ variant_names:
       by: a11fc3a8
     tukey-kramer unequal sizes:
       variant: tukey-kramer
+      by: a11fc3a8
+  variance-inflation-factor:
+    backward stepwise selection:
+      variant: stepwise-vif-elimination
+      by: a11fc3a8
+    condition indices:
+      method: condition-index
+      by: a11fc3a8
+    full collinearity test:
+      variant: full-collinearity-vif
+      by: a11fc3a8
+    generalised:
+      variant: generalized-vif
+      by: a11fc3a8
+    generalized:
+      variant: generalized-vif
+      by: a11fc3a8
+    tolerance statistic:
+      variant: tolerance
       by: a11fc3a8
   wald-test:
     adjusted:
