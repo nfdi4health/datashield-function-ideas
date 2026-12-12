@@ -1,6 +1,6 @@
 # Literature watch
 
-Updated 2026-12-11. Round: 25 papers per field and publication month, 2017-01 to 2026-12 (**complete**).
+Updated 2026-12-12. Round: 25 papers per field and publication month, 2017-01 to 2026-12 (**complete**).
 
 Which statistical methods epidemiological research uses, from a random sample of open-access research articles in PubMed and PMC per field and month (no reviews). Claude lists each paper's methods from its abstract and methods section; only IDs, titles and the methods are stored.
 
@@ -28,18 +28,18 @@ Papers read: 26365, 25595 of them usable (7910 of these in the last 36 months, w
 | Method | Share, last 3 years | Papers | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | Trend | In DataSHIELD |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Chi-square test | 46% | 3642 | 39% | 40% | 41% | 42% | 41% | 44% | 46% | 46% | 46% | 46% | rising | yes (`dsBaseClient::ds.table`) |
-| Student's t-test | 35% | 2762 | 31% | 31% | 32% | 31% | 35% | 31% | 32% | 34% | 36% | 34% | rising | unconfirmed |
+| Student's t-test | 35% | 2760 | 31% | 31% | 32% | 31% | 35% | 31% | 32% | 34% | 36% | 34% | rising | unconfirmed |
 | Logistic regression | 32% | 2506 | 27% | 25% | 26% | 28% | 26% | 29% | 31% | 30% | 32% | 33% | rising | yes (`dsBaseClient::ds.glm`) |
 | Mann-Whitney U test | 31% | 2471 | 22% | 23% | 23% | 25% | 27% | 25% | 26% | 29% | 31% | 33% | rising | partly (`dsBaseClient::ds.ranksSecure`) |
 | Fisher's exact test | 22% | 1735 | 16% | 17% | 17% | 18% | 18% | 19% | 18% | 19% | 21% | 25% | rising | no |
 | Linear regression | 18% | 1400 | 18% | 17% | 18% | 17% | 18% | 16% | 16% | 16% | 17% | 20% | steady | yes (`dsBaseClient::ds.glm`) |
 | Analysis of variance (ANOVA) | 15% | 1190 | 16% | 15% | 15% | 15% | 15% | 14% | 14% | 15% | 15% | 15% | steady | no |
 | Cox proportional hazards regression | 15% | 1171 | 11% | 11% | 12% | 12% | 12% | 13% | 15% | 14% | 14% | 16% | rising | yes (`dsSurvivalClient::ds.coxph`) |
-| ROC curve analysis | 14% | 1137 | 7% | 7% | 8% | 9% | 9% | 9% | 9% | 12% | 16% | 15% | rising | yes (`dsBinVal::dsROCGLM`) |
+| ROC curve analysis | 14% | 1136 | 7% | 7% | 8% | 9% | 9% | 9% | 9% | 12% | 16% | 15% | rising | yes (`dsBinVal::dsROCGLM`) |
 | Spearman's rank correlation | 12% | 974 | 8% | 9% | 10% | 11% | 10% | 9% | 10% | 10% | 12% | 14% | rising | unclear |
-| Kruskal-Wallis test | 12% | 921 | 8% | 8% | 8% | 8% | 10% | 11% | 10% | 11% | 11% | 13% | rising | no |
+| Kruskal-Wallis test | 12% | 923 | 8% | 8% | 8% | 8% | 10% | 11% | 10% | 11% | 11% | 13% | rising | no |
 | Kaplan-Meier estimator | 12% | 919 | 10% | 9% | 10% | 10% | 11% | 11% | 11% | 11% | 11% | 12% | rising | yes (`dsSurvivalClient::ds.survfit`) |
-| Pearson correlation | 11% | 886 | 11% | 10% | 11% | 10% | 12% | 9% | 10% | 11% | 12% | 11% | steady | yes (`dsBaseClient::ds.cor`) |
+| Pearson correlation | 11% | 884 | 11% | 10% | 11% | 10% | 12% | 9% | 10% | 11% | 12% | 11% | steady | yes (`dsBaseClient::ds.cor`) |
 | Shapiro-Wilk test | 11% | 866 | 4% | 4% | 5% | 6% | 6% | 7% | 6% | 8% | 12% | 13% | rising | unconfirmed |
 | false-discovery-rate-correction | 9% | 707 | 4% | 5% | 5% | 6% | 6% | 5% | 5% | 6% | 8% | 13% | rising | no |
 | Subgroup analysis | 9% | 707 | 3% | 3% | 4% | 3% | 4% | 5% | 7% | 8% | 9% | 9% | rising | no |
@@ -62,7 +62,7 @@ xychart-beta
   title "Student's t-test: share of papers per year"
   x-axis [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
   y-axis "%" 0 --> 40
-  line [30.6, 31.5, 32.0, 31.1, 34.9, 31.4, 32.1, 34.3, 36.5, 34.0]
+  line [30.6, 31.5, 32.0, 31.1, 34.9, 31.4, 32.1, 34.3, 36.5, 33.9]
 ```
 
 ```mermaid
@@ -93,7 +93,7 @@ xychart-beta
 
 | Method | Variant | Papers | In DataSHIELD |
 |---|---|---|---|
-| Student's t-test | Independent samples | 1420 | unconfirmed |
+| Student's t-test | Independent samples | 1419 | unconfirmed |
 | Analysis of variance (ANOVA) | One-way ANOVA | 1359 | – |
 | false-discovery-rate-correction | Benjamini-Hochberg procedure | 1066 | – |
 | Student's t-test | Paired samples | 998 | – |
@@ -105,10 +105,10 @@ xychart-beta
 | Analysis of variance (ANOVA) | Repeated measures ANOVA | 332 | – |
 | Student's t-test | Welch unequal variances | 286 | – |
 | Poisson regression | Robust standard errors | 275 | – |
+| Generalized linear mixed model | Random intercept | 270 | – |
 | Cox proportional hazards regression | Time-varying covariates | 264 | – |
 | Propensity score matching | Nearest-neighbor matching | 263 | – |
-| Generalized linear mixed model | Random intercept | 261 | – |
-| Mediation analysis | Bootstrap confidence intervals | 259 | – |
+| Mediation analysis | Bootstrap confidence intervals | 258 | – |
 | Stepwise variable selection | Backward elimination | 240 | – |
 | Logistic regression | Stratified analysis | 228 | – |
 | ROC curve analysis | Youden optimal cutoff | 224 | – |
@@ -163,9 +163,9 @@ Papers read: 2422, 2366 of them usable (730 of these in the last 36 months, whic
 
 | Method | Share, last 3 years | Papers | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | Trend | In DataSHIELD |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Chi-square test | 55% | 398 | 50% | 46% | 51% | 50% | 46% | 53% | 55% | 53% | 57% | 53% | rising | yes (`dsBaseClient::ds.table`) |
-| Student's t-test | 45% | 330 | 43% | 44% | 47% | 43% | 43% | 37% | 40% | 44% | 48% | 44% | steady | unconfirmed |
-| Logistic regression | 38% | 274 | 30% | 37% | 32% | 33% | 30% | 34% | 31% | 36% | 37% | 40% | steady | yes (`dsBaseClient::ds.glm`) |
+| Chi-square test | 54% | 397 | 50% | 46% | 51% | 50% | 46% | 53% | 55% | 53% | 57% | 52% | rising | yes (`dsBaseClient::ds.table`) |
+| Student's t-test | 45% | 329 | 43% | 44% | 47% | 43% | 43% | 37% | 40% | 44% | 48% | 43% | steady | unconfirmed |
+| Logistic regression | 37% | 273 | 30% | 37% | 32% | 33% | 30% | 34% | 31% | 36% | 37% | 39% | steady | yes (`dsBaseClient::ds.glm`) |
 | Mann-Whitney U test | 32% | 237 | 26% | 27% | 28% | 23% | 26% | 27% | 32% | 31% | 34% | 32% | rising | partly (`dsBaseClient::ds.ranksSecure`) |
 | Analysis of variance (ANOVA) | 22% | 159 | 19% | 20% | 19% | 20% | 18% | 23% | 16% | 19% | 23% | 23% | steady | no |
 | Fisher's exact test | 21% | 153 | 14% | 16% | 14% | 13% | 15% | 21% | 16% | 20% | 19% | 24% | rising | no |
@@ -190,7 +190,7 @@ Papers read: 2422, 2366 of them usable (730 of these in the last 36 months, whic
 | Analysis of variance (ANOVA) | Repeated measures ANOVA | 43 | – |
 | Propensity score matching | Caliper matching | 41 | – |
 | Linear mixed model | Random intercept | 40 | – |
-| Logistic regression | Stratified analysis | 30 | – |
+| Logistic regression | Stratified analysis | 29 | – |
 | Cox proportional hazards regression | Stratified baseline hazards | 27 | – |
 | Mediation analysis | Bootstrap confidence intervals | 27 | – |
 | Poisson regression | Robust standard errors | 27 | – |
@@ -212,7 +212,7 @@ Papers read: 2425, 2366 of them usable (715 of these in the last 36 months, whic
 | Mann-Whitney U test | 21% | 153 | 16% | 15% | 22% | 16% | 16% | 20% | 19% | 23% | 19% | 23% | rising | partly (`dsBaseClient::ds.ranksSecure`) |
 | Linear regression | 20% | 142 | 18% | 18% | 20% | 20% | 28% | 20% | 18% | 20% | 19% | 21% | steady | yes (`dsBaseClient::ds.glm`) |
 | Analysis of variance (ANOVA) | 16% | 117 | 22% | 19% | 18% | 21% | 16% | 14% | 13% | 18% | 18% | 13% | falling | no |
-| Pearson correlation | 15% | 106 | 16% | 14% | 14% | 10% | 15% | 9% | 12% | 15% | 18% | 12% | steady | yes (`dsBaseClient::ds.cor`) |
+| Pearson correlation | 15% | 105 | 16% | 14% | 14% | 10% | 15% | 9% | 12% | 15% | 18% | 12% | steady | yes (`dsBaseClient::ds.cor`) |
 | Fisher's exact test | 14% | 97 | 7% | 12% | 15% | 10% | 12% | 10% | 12% | 10% | 11% | 19% | rising | no |
 | ROC curve analysis | 12% | 83 | 4% | 6% | 4% | 7% | 3% | 6% | 4% | 8% | 13% | 14% | rising | yes (`dsBinVal::dsROCGLM`) |
 | Spearman's rank correlation | 11% | 77 | 8% | 8% | 9% | 10% | 7% | 6% | 7% | 12% | 10% | 11% | steady | unclear |
@@ -235,7 +235,7 @@ Papers read: 2425, 2366 of them usable (715 of these in the last 36 months, whic
 | Linear regression | Interaction terms | 39 | – |
 | Cox proportional hazards regression | Stratified baseline hazards | 37 | – |
 | Logistic regression | Survey-weighted | 37 | – |
-| Generalized linear mixed model | Random intercept | 32 | – |
+| Generalized linear mixed model | Random intercept | 33 | – |
 | Cox proportional hazards regression | Time-varying covariates | 28 | – |
 | Propensity score matching | Nearest-neighbor matching | 27 | – |
 | Cox proportional hazards regression | Robust standard errors | 26 | – |
@@ -251,13 +251,13 @@ Papers read: 2359, 2274 of them usable (708 of these in the last 36 months, whic
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Chi-square test | 49% | 347 | 48% | 44% | 48% | 50% | 40% | 44% | 49% | 52% | 46% | 49% | steady | yes (`dsBaseClient::ds.table`) |
 | Kaplan-Meier estimator | 36% | 256 | 40% | 37% | 38% | 37% | 36% | 39% | 39% | 40% | 33% | 35% | steady | yes (`dsSurvivalClient::ds.survfit`) |
-| Mann-Whitney U test | 34% | 244 | 25% | 24% | 30% | 29% | 34% | 25% | 32% | 35% | 31% | 37% | rising | partly (`dsBaseClient::ds.ranksSecure`) |
-| Student's t-test | 32% | 226 | 33% | 32% | 37% | 30% | 31% | 31% | 35% | 34% | 31% | 31% | steady | unconfirmed |
+| Mann-Whitney U test | 34% | 243 | 25% | 24% | 30% | 29% | 34% | 25% | 32% | 35% | 31% | 36% | rising | partly (`dsBaseClient::ds.ranksSecure`) |
+| Student's t-test | 32% | 225 | 33% | 32% | 37% | 30% | 31% | 31% | 35% | 34% | 31% | 30% | steady | unconfirmed |
 | Fisher's exact test | 32% | 224 | 26% | 21% | 31% | 30% | 22% | 21% | 28% | 32% | 27% | 35% | rising | no |
 | Logistic regression | 30% | 213 | 15% | 20% | 16% | 18% | 20% | 21% | 27% | 26% | 33% | 31% | rising | yes (`dsBaseClient::ds.glm`) |
 | Cox proportional hazards regression | 29% | 208 | 32% | 27% | 27% | 27% | 31% | 29% | 34% | 31% | 24% | 33% | steady | yes (`dsSurvivalClient::ds.coxph`) |
 | Log-rank test | 28% | 196 | 33% | 28% | 28% | 30% | 27% | 24% | 28% | 32% | 25% | 26% | steady | no |
-| ROC curve analysis | 21% | 150 | 10% | 14% | 10% | 15% | 14% | 19% | 14% | 18% | 25% | 21% | rising | yes (`dsBinVal::dsROCGLM`) |
+| ROC curve analysis | 21% | 149 | 10% | 14% | 10% | 15% | 14% | 19% | 14% | 18% | 25% | 20% | rising | yes (`dsBinVal::dsROCGLM`) |
 | Kruskal-Wallis test | 9% | 63 | 7% | 6% | 9% | 6% | 8% | 11% | 8% | 7% | 7% | 12% | steady | no |
 | *papers read* | | | 233 | 231 | 225 | 218 | 214 | 220 | 225 | 230 | 227 | 251 | | |
 
@@ -265,7 +265,7 @@ Papers read: 2359, 2274 of them usable (708 of these in the last 36 months, whic
 
 | Method | Variant | Papers | In DataSHIELD |
 |---|---|---|---|
-| Student's t-test | Independent samples | 90 | unconfirmed |
+| Student's t-test | Independent samples | 89 | unconfirmed |
 | Analysis of variance (ANOVA) | One-way ANOVA | 88 | – |
 | Student's t-test | Paired samples | 76 | – |
 | false-discovery-rate-correction | Benjamini-Hochberg procedure | 46 | – |
@@ -278,11 +278,11 @@ Papers read: 2359, 2274 of them usable (708 of these in the last 36 months, whic
 | Cox proportional hazards regression | Time-varying covariates | 24 | – |
 | Stepwise variable selection | Backward elimination | 22 | – |
 | Direct standardization | Age standardization | 21 | – |
-| gradient-boosting | XGBoost | 19 | – |
 | Analysis of variance (ANOVA) | Repeated measures ANOVA | 18 | – |
 | Bootstrap | Optimism-corrected internal validation | 18 | – |
 | Concordance index (C-index) | Harrell's C | 18 | – |
 | Cross-validation | K-fold cross-validation | 18 | – |
+| gradient-boosting | XGBoost | 18 | – |
 | Cox proportional hazards regression | Age as time scale | 16 | – |
 | Linear mixed model | Random intercept | 15 | – |
 
@@ -335,9 +335,9 @@ Papers read: 2450, 2341 of them usable (735 of these in the last 36 months, whic
 
 | Method | Share, last 3 years | Papers | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | Trend | In DataSHIELD |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Chi-square test | 48% | 351 | 42% | 41% | 39% | 49% | 43% | 51% | 50% | 44% | 50% | 49% | rising | yes (`dsBaseClient::ds.table`) |
-| Logistic regression | 36% | 262 | 29% | 26% | 30% | 33% | 26% | 25% | 35% | 33% | 36% | 38% | rising | yes (`dsBaseClient::ds.glm`) |
-| Mann-Whitney U test | 30% | 224 | 25% | 25% | 22% | 30% | 31% | 25% | 27% | 27% | 30% | 35% | rising | partly (`dsBaseClient::ds.ranksSecure`) |
+| Chi-square test | 48% | 352 | 42% | 41% | 39% | 49% | 43% | 51% | 50% | 44% | 50% | 50% | rising | yes (`dsBaseClient::ds.table`) |
+| Logistic regression | 36% | 263 | 29% | 26% | 30% | 33% | 26% | 25% | 35% | 33% | 36% | 39% | rising | yes (`dsBaseClient::ds.glm`) |
+| Mann-Whitney U test | 31% | 225 | 25% | 25% | 22% | 30% | 31% | 25% | 27% | 27% | 30% | 35% | rising | partly (`dsBaseClient::ds.ranksSecure`) |
 | Fisher's exact test | 30% | 218 | 22% | 28% | 20% | 29% | 23% | 29% | 22% | 21% | 30% | 37% | rising | no |
 | Student's t-test | 28% | 205 | 21% | 23% | 24% | 22% | 32% | 30% | 33% | 26% | 30% | 28% | rising | unconfirmed |
 | ROC curve analysis | 13% | 93 | 10% | 6% | 9% | 9% | 12% | 7% | 6% | 9% | 13% | 16% | rising | yes (`dsBinVal::dsROCGLM`) |
@@ -369,8 +369,8 @@ Papers read: 2450, 2341 of them usable (735 of these in the last 36 months, whic
 | Propensity score matching | Caliper matching | 19 | – |
 | Student's t-test | Welch unequal variances | 19 | – |
 | Cox proportional hazards regression | Stratified baseline hazards | 16 | – |
+| Logistic regression | Cluster-robust standard errors | 16 | – |
 | Poisson regression | Modified Poisson regression | 16 | – |
-| Analysis of variance (ANOVA) | Repeated measures ANOVA | 15 | – |
 
 ## pregnancy-child
 
@@ -404,8 +404,8 @@ Papers read: 2451, 2367 of them usable (721 of these in the last 36 months, whic
 | Student's t-test | Welch unequal variances | 34 | – |
 | Analysis of variance (ANOVA) | Analysis of covariance | 30 | – |
 | Poisson regression | Modified Poisson regression | 27 | – |
+| Logistic regression | Stratified analysis | 26 | – |
 | Linear mixed model | Random slopes | 25 | – |
-| Logistic regression | Stratified analysis | 25 | – |
 | Generalized linear mixed model | Binomial logit link | 24 | – |
 | Generalized estimating equations | Exchangeable working correlation | 23 | – |
 | Generalized estimating equations | Robust sandwich standard errors | 21 | – |
@@ -447,7 +447,7 @@ Papers read: 2514, 2453 of them usable (740 of these in the last 36 months, whic
 | Student's t-test | Paired samples | 64 | – |
 | Cox proportional hazards regression | Time-varying covariates | 63 | – |
 | Cox proportional hazards regression | Age as time scale | 55 | – |
-| Generalized linear mixed model | Random intercept | 48 | – |
+| Generalized linear mixed model | Random intercept | 52 | – |
 | Generalized linear mixed model | Binomial logit link | 38 | – |
 | Poisson regression | Robust standard errors | 37 | – |
 | Linear regression | Log-transformed outcome | 33 | – |
