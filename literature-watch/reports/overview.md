@@ -1,6 +1,6 @@
 # Literature watch
 
-Updated 2026-12-12. Round: 25 papers per field and publication month, 2017-01 to 2026-12 (**complete**).
+Updated 2026-12-13. Round: 25 papers per field and publication month, 2017-01 to 2026-12 (**complete**).
 
 Which statistical methods epidemiological research uses, from a random sample of open-access research articles in PubMed and PMC per field and month (no reviews). Claude lists each paper's methods from its abstract and methods section; only IDs, titles and the methods are stored.
 
