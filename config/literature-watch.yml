@@ -19,7 +19,7 @@ search:
 # into a 5-hour session on Max 5x); a run started by hand can set another
 # number once (max-papers).
 sampling:
-  target_per_month: 25
+  target_per_month: 100
   # 10 years for the first backfill (user, 2026-11-18), an exception to the
   # default of 5. Once the round is complete, the same nightly run only
   # reads each month that becomes due.
@@ -28,7 +28,7 @@ sampling:
   # later are picked up by the nightly re-search of the newest months.
   lag_months: 0           # the newest month is this many months back
   recheck_months: 6       # the newest months are searched again on each run's day
-  papers_per_run: 1500    # at most this many papers per run (the manual input max-papers overrides it once)
+  papers_per_run: 2000    # at most this many papers per run (the manual input max-papers overrides it once)
 
 # Reading: papers per Claude call, and how much of a methods section (its
 # statistics subsections first).
