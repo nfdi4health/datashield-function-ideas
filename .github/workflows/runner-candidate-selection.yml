@@ -6,7 +6,7 @@ name: Candidate Selection (runner)
 # DataSHIELD?" down the ranking until each list has its gaps (7 most used,
 # 3 on the rise); the gaps researched by Claude with web search (a brief is
 # reused for six months while its verdict stays the same, then updated);
-# and the candidate pull request to the hub, three boxes per candidate,
+# and the candidate pull request to the hub, four boxes per candidate,
 # with what the ranking rests on (papers read per publication year) on top.
 # Reads no papers. Called from the private runner repository
 # FlorianSchw/datashield-agent-runner, in the subscription's queue; started
