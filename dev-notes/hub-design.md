@@ -254,7 +254,7 @@ not aimed at a specific package.
   under their own account (visible username, their own choice). The step
   title can still reveal a research question: the template should ask for
   the method only, and the title should be the method, not the step.
-- **Routing:** a label per topic package (e.g. `dsClusterAnalysis`) maps,
+- **Routing:** a label per topic package (e.g. `dsCluster`) maps,
   via a config list, to a repository; the workflow copies the issue there
   (GitHub's transfer only works within one owner) with a link back; the
   hub issue stays open as the demand record, status mirrored back. Who may
