@@ -17,6 +17,6 @@ routes:
   dsGamlss: bips-hb/dsGamlssClient
   dsSwissKnife: sib-swiss/dsSwissKnifeClient
   dsMTL: transbioZI/dsMTLClient
-  dsClusterAnalysis: FlorianSchw/dsClusterAnalysisClient
-  dsIntestinalMicrobiomics: FlorianSchw/dsIntestinalMicrobiomicsClient
+  dsCluster: nfdi4health/dsClusterClient
+  dsBiomarker: nfdi4health/dsBiomarkerClient
   dsSupportClient: nfdi4health/dsSupportClient   # client only, no server package
