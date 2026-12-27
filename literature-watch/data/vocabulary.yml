@@ -890,13 +890,14 @@ methods:
       welch:
         name: Welch's ANOVA
     exists:
-      verdict: none
-      function: ''
-      quote: ''
-      note: I looked for a function that partitions variance or gives an ANOVA F-test;
-        ds.meanSdGp only gives group means and SDs, with no test.
-      checked: '2026-11-27'
-      candidates: 37db9334
+      verdict: partial
+      function: dsBaseClient::ds.meanSdGp
+      quote: This function calculates the mean and SD of a continuous variable for
+        each class of a single factor.
+      note: It gives group means and SDs, from which an F statistic could be worked
+        out by hand, but no candidate partitions the variance or runs the ANOVA F-test.
+      checked: '2026-12-27'
+      candidates: 88b37bfa
       by: cbf0bb02
   anova-simultaneous-component-analysis:
     name: ANOVA-simultaneous component analysis (ASCA)
@@ -4442,13 +4443,12 @@ methods:
       yates-continuity-correction:
         name: Yates continuity correction
     exists:
-      verdict: 'yes'
-      function: dsBaseClient::ds.table
-      quote: Generates 1-, 2-, and 3-dimensional contingency tables with option of
-        assigning to serverside only and producing chi-squared statistics
-      note: ''
-      checked: '2026-11-27'
-      candidates: 19f2be04
+      verdict: unconfirmed
+      function: ''
+      quote: ''
+      note: (Claude said yes, but the function or its quote wasn't found.)
+      checked: '2026-12-27'
+      candidates: 51bfef4d
       by: cbf0bb02
   chou-talalay-combination-index:
     name: Chou-Talalay combination index
@@ -6766,10 +6766,11 @@ methods:
     exists:
       verdict: 'yes'
       function: dsSurvivalClient::ds.coxph
-      quote: Distributed Cox Proportional Hazards Model
+      quote: This function runs a distributed Cox Proportional Hazards (PH) Model
+        based on the WebDISCO algorithm
       note: ''
-      checked: '2026-11-27'
-      candidates: 46b1afad
+      checked: '2026-12-27'
+      candidates: e01a4a3e
       by: cbf0bb02
   cox-snell-residuals:
     name: Cox-Snell residuals
@@ -10676,10 +10677,11 @@ methods:
       verdict: none
       function: ''
       quote: ''
-      note: I looked for a multiple-testing or Benjamini-Hochberg p-value adjustment;
-        no candidate mentions one.
-      checked: '2026-11-27'
-      candidates: ae746759
+      note: No candidate adjusts p-values for multiple testing (Benjamini-Hochberg
+        or any other false discovery rate procedure); the candidates cover DiD data
+        prep, Flower strategies, OMOP plans, synthetic data and ATE estimation.
+      checked: '2026-12-27'
+      candidates: 870ecfae
       by: cbf0bb02
   false-positive-report-probability:
     name: False positive report probability (FPRP)
@@ -11076,11 +11078,11 @@ methods:
       verdict: none
       function: ''
       quote: ''
-      note: I looked for an exact or hypergeometric test on general contingency tables;
-        ds.exactHWE uses Fisher's test only for Hardy-Weinberg equilibrium on SNPs,
-        and the table functions offer only chi-squared.
-      checked: '2026-11-27'
-      candidates: cdb83cf3
+      note: I looked for a general Fisher's exact test on contingency tables and found
+        none; ds.exactHWE uses Fisher's test only to test SNPs for Hardy-Weinberg
+        equilibrium.
+      checked: '2026-12-27'
+      candidates: e607f82b
       by: cbf0bb02
     variants:
       clustered-observations:
@@ -16516,11 +16518,12 @@ methods:
     by: b1852a99
     exists:
       verdict: 'yes'
-      function: dsSurvivalClient::ds.survfit
-      quote: Creates a server side Survival fit (survfit) object
-      note: ds.plotsurvfit plots the privacy-preserving survival curves.
-      checked: '2026-11-27'
-      candidates: aeec4a65
+      function: dsSurvivalClient::ds.plotsurvfit
+      quote: Performs plotting of privacy preserving survival curves.
+      note: The survival curves come from a server-side survfit object made with ds.survfit;
+        the documents do not say whether the numeric estimates can be returned.
+      checked: '2026-12-27'
+      candidates: f4533ff3
       by: cbf0bb02
     variants:
       age-time-scale:
@@ -16785,12 +16788,11 @@ methods:
       verdict: none
       function: ''
       quote: ''
-      note: I looked for a Kolmogorov-Smirnov test comparing empirical CDFs; the candidates
-        offer only Shapiro-Wilk, Anderson-Darling or an unspecified normality test,
-        ECDF-based summary statistics, and random number generators, and none says
-        it runs a KS test.
-      checked: '2026-11-30'
-      candidates: 49201b07
+      note: I looked for a Kolmogorov-Smirnov or ECDF-based comparison test, but the
+        candidates offer only Shapiro-Wilk and Anderson-Darling normality tests, summary
+        statistics, distribution tables and random number generators.
+      checked: '2026-12-27'
+      candidates: 00e2fd45
       by: cbf0bb02
     variants:
       one-sample:
@@ -16881,14 +16883,14 @@ methods:
     added: '2026-11-19'
     by: b1852a99
     exists:
-      verdict: none
-      function: ''
-      quote: ''
-      note: I looked for a rank-based test comparing three or more independent groups;
-        the candidates only rank, give quantiles or summarise groups, and none of
-        them runs a test.
-      checked: '2026-11-27'
-      candidates: c6c63a25
+      verdict: partial
+      function: dsBaseClient::ds.ranksSecure
+      quote: Securely generate the ranks of a numeric vector and estimate true global
+        quantiles across all data sources simultaneously
+      note: It gives global ranks across all sources, but no candidate computes the
+        Kruskal-Wallis statistic or its test across groups.
+      checked: '2026-12-27'
+      candidates: 0d534031
       by: cbf0bb02
     variants:
       bootstrap-p-value:
@@ -18624,10 +18626,9 @@ methods:
       function: dsBaseClient::ds.glm
       quote: Fits a Generalized Linear Model (GLM) on data from single or multiple
         sources on the server-side.
-      note: Linear regression is the Gaussian case of the GLM, fitted on data pooled
-        across sources.
-      checked: '2026-11-27'
-      candidates: 0990e9a7
+      note: Linear regression is the Gaussian-family GLM.
+      checked: '2026-12-27'
+      candidates: 66316f45
       by: cbf0bb02
   linear-splines:
     name: Linear spline regression
@@ -19744,10 +19745,10 @@ methods:
       function: dsBaseClient::ds.ranksSecure
       quote: Securely generate the ranks of a numeric vector and estimate true global
         quantiles across all data sources simultaneously
-      note: It gives global ranks, which the test is built on, but the documents describe
-        no function that computes the U statistic or its p-value.
-      checked: '2026-11-27'
-      candidates: 64c281e3
+      note: It gives pooled ranks, which a Mann-Whitney test needs, but no candidate
+        computes the U statistic or its p-value.
+      checked: '2026-12-27'
+      candidates: 1319a4c9
       by: cbf0bb02
     variants:
       bonferroni-corrected:
@@ -22671,10 +22672,10 @@ methods:
       function: dsBaseClient::ds.mice
       quote: The function creates multiple imputations (replacement values) for multivariate
         missing data.
-      note: Rubin's pooling of the analyses on the imputed data is a separate step,
-        done with ds-helper::dh.pool.
-      checked: '2026-11-27'
-      candidates: 8d373154
+      note: Imputation is recommended per study, and pooling the results with Rubin's
+        rules is done by ds-helper::dh.pool.
+      checked: '2026-12-27'
+      candidates: d4821e45
       by: cbf0bb02
   multiple-instance-learning:
     name: Multiple instance learning
@@ -29988,8 +29989,8 @@ methods:
       function: ''
       quote: ''
       note: (Claude said yes, but the function or its quote wasn't found.)
-      checked: '2026-11-27'
-      candidates: d77caebf
+      checked: '2026-12-27'
+      candidates: 40e9bcd3
       by: cbf0bb02
     variants:
       aic-knot-selection:
@@ -31487,12 +31488,13 @@ methods:
     added: '2026-11-19'
     by: b1852a99
     exists:
-      verdict: unconfirmed
-      function: ''
-      quote: ''
-      note: (Claude said yes, but the function or its quote wasn't found.)
-      checked: '2026-11-27'
-      candidates: c5785d6d
+      verdict: 'yes'
+      function: dsExposomeClient::ds.shapiro.test
+      quote: Perform the Shapiro-Wilk Normality Test on a numeric vector (or column
+        of a data frame)
+      note: ''
+      checked: '2026-12-27'
+      candidates: 79a12d49
       by: cbf0bb02
   shapley-decomposition:
     name: Shorrocks-Shapley decomposition
@@ -33744,14 +33746,13 @@ methods:
       wald-interaction-test:
         name: Wald interaction test
     exists:
-      verdict: none
-      function: ''
-      quote: ''
-      note: I looked for effects estimated within strata or interaction tests; dh.meanByGroup
-        only describes a variable by strata, and the regression and meta-analysis
-        functions don't mention subgroup or interaction analysis.
-      checked: '2026-11-27'
-      candidates: f2a5b005
+      verdict: partial
+      function: ds-helper::dh.meanByGroup
+      quote: Describes a numeric variable by strata of another numeric grouping variable.
+      note: Only descriptive summaries by strata are documented; no candidate is described
+        as estimating effects within subgroups or testing subgroup-by-treatment interactions.
+      checked: '2026-12-27'
+      candidates: c209a284
       by: cbf0bb02
   subsampling:
     name: Subsampling
@@ -34187,12 +34188,12 @@ methods:
           verdict: unconfirmed
           function: ''
           quote: ''
-          note: The only t-test is a differentially private one with unknown status
-            and no description, so the documents don't confirm it handles independent
-            samples or pooling. (Claude said partial, but the function or its quote
-            wasn't found.)
-          checked: '2026-11-27'
-          candidates: 6cf81e14
+          note: This is a differentially private (noise-added) t-test, its status
+            is unknown, and the documents don't say whether it handles independent
+            samples or pooling across studies. (Claude said partial, but the function
+            or its quote wasn't found.)
+          checked: '2026-12-27'
+          candidates: 65600f55
           by: cbf0bb02
       log-transformed:
         name: Log-transformed outcome
@@ -34230,12 +34231,11 @@ methods:
       verdict: unconfirmed
       function: ''
       quote: ''
-      note: The only t-test candidate is a differentially private (noise-added) version
-        with unknown status and no description; the production functions only give
-        group means and SDs, not a test. (Claude said partial, but the function or
-        its quote wasn't found.)
-      checked: '2026-11-27'
-      candidates: 5056fdb4
+      note: The only t-test candidate is a differentially private version with unknown
+        status and no description, so the plain exact t-test is not documented. (Claude
+        said partial, but the function or its quote wasn't found.)
+      checked: '2026-12-27'
+      candidates: aa178276
       by: cbf0bb02
   tabnet:
     name: TabNet
